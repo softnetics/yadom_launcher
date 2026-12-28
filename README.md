@@ -115,3 +115,8 @@ Codes such as "design D11" or "task 6.11" in comments point to our internal desi
 - [CAD specification](cad/v2/SPEC.md)
 - [Test rig print set](cad/print/v46_2026-12-22/README.md)
 - [Parts list](hardware/BOM.md)
+
+## Rights
+
+All rights reserved. This repository is public for viewing only: no licence is given to copy, modify, build or redistribute
+it. `.claude/skills/cad-bench/` is third-party code under its own MIT licence.
