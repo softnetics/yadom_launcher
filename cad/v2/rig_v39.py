@@ -1,7 +1,7 @@
 """Spike 3.1 test rig v39: spoked TPU tyre D at a FIXED gap. Nothing moves: both skew seats are screwed to the deck.
 
 User, 2026-12-22: take the gap adjustment out for now (v38's bidirectional lead screw, rods and carriages are shelved,
-kept in rig_v38.py for later; the final launcher must still let the gap move, see memory rig-pending-changes).
+kept in rig_v38.py for later; the final launcher must still let the gap move).
 - Both saddles (v35's saddle, the same printed part twice) stand on the deck at y = +-c/2, c = 15.7 + 45 - 2 x 1.09
   = 58.52 (tyre D: 20 N on Ø15.7, 41 N on the Ø17 band; tools/tyre_nl.py, TPU E = 26 MPa assumed). Gap 13.52.
 - Saddle B is turned 180 deg about z (as v35); saddle A is not. Each has 4 M3 inserts underneath, screws from below.

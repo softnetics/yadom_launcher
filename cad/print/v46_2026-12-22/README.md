@@ -1,6 +1,6 @@
 # Print set v46 (2026-12-22): base designed from a load simulation
 
-**Changed in place on 2026-12-23 (user's request, before anything was printed):** only deck and stands.
+**Changed in place on 2026-12-23 (before anything was printed):** only deck and stands.
 - Deck: one rounded rectangle 174 x 129 (no arms or notches), free rib ends cut at 45°, no plastic printed in the air any more. Same ribs, same holes.
 - Stands: now a left and a right one (`_L`, `_R`), with a 30 x 22 x 6 mm flange outside the front foot. **Clamp both flanges to the table**, front of the rig
   at the table's edge: the recoil pushes back and lifts the front.

@@ -1,5 +1,4 @@
 // Two flywheels: speed ramp, PI loop, ready gate, shot detection, faults. Pure C: test/flywheel_test.c.
-// Spec: openspec/changes/rebuild-bldc-shooter/specs/launcher.
 //
 // Call fw_step() every FW_DT with each wheel's measured rpm; it sets u[] (throttle 0..1). A fault cuts
 // the throttle and stays until fw_set_target(). Dip = largest fall below the speed just before the push,

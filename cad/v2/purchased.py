@@ -52,7 +52,7 @@ XIAO_S3 = {"pcb": (21.0, 17.8)}
 STEPSTICK = {"pcb": (15.24, 20.32), "row_gap": 12.7}
 
 # --- Full CAD draft, 2026-12-21 (cad/v2/layout.py) ---
-BEARING_6812 = {"id": 60.0, "od": 78.0, "w": 10.0}   # pan main bearing (user's call 2026-12-21), ISO 15
+BEARING_6812 = {"id": 60.0, "od": 78.0, "w": 10.0}   # pan main bearing (chosen 2026-12-21), ISO 15
 BEARING_6804["inner_od"] = 24.5   # inner-ring shoulder Ø, typical for 6804 (shoulders must stay inside it)
 BEARING_6806["inner_od"] = 34.5
 BEARING_6812["inner_od"] = 64.5

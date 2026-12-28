@@ -1,6 +1,9 @@
 # Rebuild BOM
 
-Parts for the rebuild, as chosen in tasks 2.1 and 2.2. Most links are **search pages**: pick a seller
+> Working list in date order: later sections replace earlier ones. The drum, capstan, linear rods, bushings and slide springs
+> are no longer used. The current parts are in `cad/v2/purchased.py`. "On hand" means we already had the part.
+
+Parts for the rebuild. Most links are **search pages**: pick a seller
 whose listing states the spec in the "Must state" column. Each named-model link is the product page the
 spec was checked on. Buy the **spike** rows first. They are enough to run spikes 3.1-3.3.
 
@@ -49,7 +52,7 @@ tries in two values.
 | Spike rig: squeeze spring | compression spring, OD ≤ 9, free length ≈ 25, k ≈ 2-4 N/mm (10-40 N in its travel); an assorted kit is fine | 1 kit | OD, k | find a Thai shop |
 | Spike rig: fasteners | M4 × 20 bolt + nut (pivot), M4 × 30 + nut (spring screw), M3 × 10 + nut (stop), M3 × 12 (wedges, guide, rails), M3 × 6 button (wheel cap), M5 flanged nylock + washer (prop nut, usually with the motor), inserts M3×6×5 and M3×3×4 | per `cad/v2/` | ISO | shop stock |
 | Homing switch | roller-lever microswitch (KW12-3 / V-156-1C25 class) | 2 (+2 spare) | roller lever | [Shopee: KW12-3 roller ×5](https://shopee.co.th/amp/SP-5Pcs-Set-Micro-Roller-Lever-Arm-Open-Close-Limit-Switch-KW12-3-PCB-Microswitch-SV-i.131625479.6602318914) |
-| 12 V supply | **Mean Well LRS-150-12** 12 V 12.5 A, open frame 159 × 97 × 30 (AC terminals need a cover); seller issues full tax invoices | 1 | genuine Mean Well | [Shopee (Khon Kaen)](https://shopee.co.th/product/1680913954/51807462654) |
+| 12 V supply | **Mean Well LRS-150-12** 12 V 12.5 A, open frame 159 × 97 × 30 (AC terminals need a cover) | 1 | genuine Mean Well | [Shopee (Khon Kaen)](https://shopee.co.th/product/1680913954/51807462654) |
 | 6 V buck (indexer) | MP1584 adjustable, 3 A, set to 6.0 V | 1 | 3 A | [Lazada: MP1584EN 3A adjustable](https://www.lazada.co.th/products/mp1584en-dc-dc-3a-adjustable-step-down-module-i1447868221.html) |
 | 5 V buck (XIAO) | Mini560 fixed 5 V, 5 A | 1 | fixed 5 V | [Shopee: Mini560 5V](https://shopee.co.th/search?keyword=Mini560%205V) |
 | Pan joint pair | silicone wire 18 AWG, red + black | 1 m each | silicone, fine strand | [Shopee: silicone wire 18AWG](https://shopee.co.th/search?keyword=silicone%20wire%2018awg) |

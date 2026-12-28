@@ -202,7 +202,7 @@ renderer.domElement.addEventListener("pointermove",ev=>{const r=renderer.domElem
  if(hiName!==p.name){hiName=p.name;applyMaterials();}});
 renderer.domElement.addEventListener("pointerleave",()=>{el("tip").hidden=true;hiName=null;applyMaterials();});
 // right panel text
-el("rev").textContent="layout "+META.rev+" · design D11 · OpenSpec rebuild-bldc-shooter";
+el("rev").textContent="layout "+META.rev+" · design D11";
 el("dims").textContent=META.dims; el("mass").textContent=META.mass;
 el("verdict").innerHTML=META.clean?'<span class="pill ok">CLEAN</span>':'<span class="pill warn">ยังมีปัญหา</span>';
 const B=META.bom, link=l=>l&&l.startsWith("http")?`<a href="${l}" target="_blank" rel="noopener">ร้าน</a>`:(l||"");

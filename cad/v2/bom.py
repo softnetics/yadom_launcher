@@ -1,7 +1,7 @@
 """BOM of the rev D2 cannon for the viewer: bought parts (matched to the assembly's part names, qty counted
 from the model), printed parts (grams from the CAD volume) and the small parts the model does not draw.
 
-Prices: full list prices from docs/order-list-2026-12-18.md / 2026-12-21.md (THB), None = not priced yet.
+Prices: list prices seen in December 2026 (THB), None = not priced yet.
 Links: hardware/BOM.md. "มีแล้ว" = on hand.
 """
 from purchased import PLA_DENSITY, PLA_FILL

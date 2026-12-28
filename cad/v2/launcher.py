@@ -4,7 +4,7 @@ origin at the nip, x along the round (forward), y left, z up, round axis = x axi
 - Each motor stands on a slim printed seat (`seat_R`, `seat_L` = its mirror) screwed to the base plate, its
   face wedged to the skew. The centres sit at y = +-c/2, c = 58.52: tyre D (spoked TPU on hub D r 16, rig
   v38/v39) squeezes Ø15.7 by 1.09 mm each side (20 N), so the tyre alone sets the squeeze. Not adjustable in
-  rev D3 (user 2026-12-22; memory rig-pending-changes keeps the later centre-lock requirement).
+  rev D3 (2026-12-22); the gap must become adjustable later.
 - Skew: the left wheel's axis turns by +skew about y, the right by -skew, so both contacts spin the
   round the same way (D2 sim).
 

@@ -35,6 +35,7 @@ Known gaps:
 
 - `main/feed_core.c` still has the index step of an earlier drum feed. The CAD now uses a gravity hopper.
 - `hardware/PINS.md` and parts of `hardware/BOM.md` still describe that drum.
+- Insert holes in `cad/v2/` are Ø4.0 for the M3×6×5 inserts and need Ø4.4. Do not print the full machine from it yet.
 - The speed loop has only been tuned against a motor model.
 - Nothing in `main/` calls `main/safety.c` yet, so the limits below are not enforced by the main firmware.
 
@@ -99,9 +100,13 @@ python -m unittest discover -s dashboard/tests
 
 - It tosses onto a desk surface. Never point it at people or animals, and keep the landing area clear.
 - Design limits: 1.5 J, 2.5 m peak height and 12 m range.
+- The HTTP API, the wireless update and the dashboard have **no login**. Use them only on a network you trust, never open to
+  the internet.
 - The power supply runs on mains voltage. Cover its terminals and unplug it before touching the wiring.
 
 ## More documentation
+
+Codes such as "design D11" or "task 6.11" in comments point to our internal design log. The text around them stands on its own.
 
 - [Launcher firmware](main/README.md)
 - [Desk button](button/README.md)

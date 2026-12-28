@@ -1,6 +1,6 @@
 # Part dimensions for the rebuild CAD (updated 2026-12-21)
 
-Every number the master layout (`cad/layout.py`) takes for a bought or on-hand part: **every row of
+Every number the master layout (`cad/v2/layout.py`) takes for a bought or on-hand part: **every row of
 `hardware/BOM.md` has a row here**. `cad/v2/purchased.py` is the only place the CAD types these numbers.
 Status says how far to trust each value:
 
@@ -17,7 +17,7 @@ Every **sheet**/**listing** value is checked against the real part on arrival (t
 
 | Part | Dimensions | Status | Source |
 |---|---|---|---|
-| Round (yadom) | Ø15.7 narrowest to Ø17 widest, length 65, mass 8 g (design 8-12 g) | measured | measured by the user (memory `flywheel-widths`, 2026-12-18 weighing) |
+| Round (yadom) | Ø15.7 narrowest to Ø17 widest, length 65, mass 8 g (design 8-12 g) | measured | measured and weighed 2026-12-18 |
 | Flywheel motor iFlight XING-E Pro 2207 1800KV | **drawing:** bell Ø26.9 ±0.05; base face to bell top 19.6 ±0.2; bell (rotating part) 13.9 long; **prop shaft M5, 13.5 from the bell top to the tip, thread 9 long, Ø3.5 × 1 tip**; base 4 × M3 (drawing: on Ø16; spec text: "16×16 mm"); 4 mm steel hollow shaft, M3 shaft screw, 9×4×4 bearings; 33.8 g; leads 150 mm 20 AWG | sheet + drawing | drawing image in the [FPVTHAI page](https://www.fpvthai.com/products/xing-e-pro-2207-1800kv-fpv-motor) description |
 | ↳ base holes | the drawing puts the 4 × M3 on a Ø16 circle (11.3 square), the spec text says 16×16 mm square. The two differ | measure | measure the hole pitch before the motor block is drawn |
 | ↳ base Ø, screw depth | base Ø28.5 ("Motor Dimension 28.5x19.7mm"); leads 3 × 20 AWG leave the base side at its bottom, between two mounting holes (shop photo). Usable thread depth in the base holes not stated: the rig screws go in 3 mm | sheet + photo; depth: measure | FPVTHAI spec list and photo; `purchased.py` `MOTOR["base_d"]` |
@@ -42,9 +42,9 @@ Every **sheet**/**listing** value is checked against the real part on arrival (t
 | Tilt hinge bearing 608-2RS (Zonemaker A275) | 8 × 22 × 7 | std | ISO 15; [Zonemaker](https://www.zonemaker.com/product/473/608-2rs-8x22x7mm-deep-groove-ball-bearing-rubber-sealed-2) (the page text also says "608zz": check the seals on arrival) |
 | Tilt hinge shaft Ø8 × 100 (Zonemaker R009) | Ø8, length 100, hardened chrome-plated, roundness < 0.01; cut into two stub shafts | listing (tolerance class not stated) | [Zonemaker](https://www.zonemaker.com/product/2218/8-mm-linear-shaft-rod-shaft-%E0%B8%A2%E0%B8%B2%E0%B8%A7-100-mm); measure Ø before sizing the cradle bores |
 | Capstan line SUMO SOBA PE 7.0 | Ø0.45, breaking load 36.2 kg (355 N), 100 m spool | listing | [Shopee (เชียงใหม่)](https://shopee.co.th/product/122439764/56118031755), seller's size table |
-| ↳ capstan ratio | sleeve Ø8 + arc R60, taken at the line centre: (60 + 0.225) / (4 + 0.225) = **14.25:1**; 1.8° / 16 microsteps / 14.25 = **0.0079° per microstep**; 180°/s at the output = 428 rpm at the motor | derived | design D5b; the sleeve and arc are printed, their sizes live in `cad/layout.py` |
+| ↳ capstan ratio | sleeve Ø8 + arc R60, taken at the line centre: (60 + 0.225) / (4 + 0.225) = **14.25:1**; 1.8° / 16 microsteps / 14.25 = **0.0079° per microstep**; 180°/s at the output = 428 rpm at the motor | derived | design D5b; the sleeve and arc are printed, their sizes live in `cad/v2/layout.py` |
 | ↳ line load | cradle ≈ 0.6 kg (guess, sum of the cradle rows ≈ 0.35 kg + printed parts), radius of gyration 50 mm (guess): I = 0.0015 kg·m². Accelerating to 180°/s in 0.1 s: 0.047 N·m; a 5 mm centre-of-mass offset: 0.029 N·m. Line force = 0.076 / 0.0602 = **1.3 N**. Preload 20 N keeps both sides taut; 355 / 20 = 18× safety | derived | assumptions marked "guess"; task 6.2 replaces them with CAD mass properties |
-| ↳ recoil rule | the largest momentum under the 1.5 J cap is √(2 × 0.012 × 1.5) = 0.19 N·s. Each mm between the muzzle line and the hinge axis kicks the cradle by 0.19 × 0.001 / 0.0015 = 7.2°/s. **The layout puts the muzzle line through the hinge axis.** | derived | feeds `cad/layout.py` (task 5.1) |
+| ↳ recoil rule | the largest momentum under the 1.5 J cap is √(2 × 0.012 × 1.5) = 0.19 N·s. Each mm between the muzzle line and the hinge axis kicks the cradle by 0.19 × 0.001 / 0.0015 = 7.2°/s. **The layout puts the muzzle line through the hinge axis.** | derived | feeds `cad/v2/layout.py` (task 5.1) |
 | Line anchor + tension screw | M3 × 20 socket head + M3 nut (tension), M3 × 6 + M3 washer (anchor clamps), inserts M3×6×5 | std | rows "Fasteners" below |
 | Homing micro switch, roller lever (Arduitronics AG00505) | sub-miniature roller lever (photo: Omron SS-5GL style, 3 tab terminals, 2 mounting holes). Omron SS family body 19.8 × 6.4 × 10.2 | std family (clone) | [photo](https://www.arduitronics.com/product/3649), [Omron SS family](https://www.tme.eu/html/EN/microswitch-snap-action-ss-omron-electronic-components/ramka_12679_EN_pelny.html); measure hole Ø/pitch and trip height |
 
@@ -78,7 +78,7 @@ Every **sheet**/**listing** value is checked against the real part on arrival (t
 | M3 socket head (ISO 4762) | head Ø5.5 × 3; clearance hole Ø3.4, counterbore Ø6.2 | std | `purchased.py` `M3` |
 | M3 hex nut (ISO 4032) | AF 5.5 × 2.4 | std | `purchased.py` `M3` |
 | M4 bolt + nut (ISO 4762 / 4032) | clearance Ø4.4; nut AF 7 × 3.2 | std | `purchased.py` `M4` |
-| Heat-set insert M3 × 6 × 5 | hole Ø4.0 × 6.0 deep (Ø4.4 for OD 5 is still untried) | project standard | memory `cad-standard-parts`; `purchased.py` `INSERT_M3x6x5` |
+| Heat-set insert M3 × 6 × 5 | hole Ø4.0 × 6.0 deep (Ø4.4 for OD 5 is still untried) | project standard | `purchased.py` `INSERT_M3x6x5` |
 | Heat-set insert M3 × 3 × 4 | hole Ø4.0 × 3.5 deep | project standard | `purchased.py` `INSERT_M3x3x4` |
 
 ## Dropped

@@ -21,7 +21,7 @@ from purchased import ESC_4IN1  # noqa: E402
 B = BS.B
 L = LAY.derive()
 END_ALLOW = 25.0
-STEPPER_LEAD = 300.0         # Teco DSH40EX24A leads (maker drawing: 305 min; the user's pair: 300)
+STEPPER_LEAD = 300.0         # Teco DSH40EX24A leads (maker drawing: 305 min; measured: 300)
 TWIST_ALLOW = 10.0           # tilt: twist only, over the stub length
 Z_RUN = BS.Z_DECK0 - 6.0     # base runs ride under the deck in the tie anchors
 ZB = CA.ZB1 + 2.0            # carriage runs in the bed strip

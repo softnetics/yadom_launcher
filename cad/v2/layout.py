@@ -1,4 +1,4 @@
-"""Master layout of the rebuilt shooter, rev D3: the cannon (OpenSpec rebuild-bldc-shooter, designs D11 + D12).
+"""Master layout of the rebuilt shooter, rev D3: the cannon (designs D11 + D12).
 
 The only place the turret's datums are typed. Every part module imports L = derive() and builds from
 it; bought-part sizes come from purchased.py. Run this file for the datum summary and the checks.
@@ -12,7 +12,7 @@ Components (design D11, one module each, every part named COMPONENT/part):
     LAUNCHER  launcher.py    two fixed skew-20 seats, tyre D at gap 13.52 (no springs, no slide)
     FEED      feed.py        breech rail, gravity hopper (10), JF-0826B pusher
 
-Frames (CLAUDE.md conventions):
+Frames (right-hand rule):
 - World {0}: bottom centre of the base, x front, y left, z up. Pan + = left (about +z).
 - Carriage frame: world rotated by pan about z. Carriage parts are built at pan = 0.
 - Reducer frame (cycloidal.py): axis z, z = 0 on the ground face (the face the ring housing bolts

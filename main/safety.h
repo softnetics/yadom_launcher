@@ -1,5 +1,4 @@
 // Shot safety envelope. Pure C: tested by test/safety_test.c.
-// Spec: openspec/changes/rebuild-bldc-shooter/specs/safety-envelope.
 //
 // Every shot, whatever its source, passes safety_check() before the feed is asked to fire. The caps
 // are compile-time constants: nothing here can be changed over the network.

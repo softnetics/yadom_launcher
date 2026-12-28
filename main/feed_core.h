@@ -1,8 +1,9 @@
-// Ammo feed sequence: indexed drum + solenoid pusher. Pure C: tested by test/feed_test.c.
+// Feed sequence: index, solenoid push, confirm. Pure C: tested by test/feed_test.c.
+// Written for an earlier drum feed. The CAD now uses a gravity hopper, which has no index step.
 //
 // One shot = index the next round into the breech, push it, then wait for the launcher's verdict
 // (wheel speed dip seen or not, within its timeout). The caller performs each returned action and
-// reports back with the matching event. Spec: openspec/changes/rebuild-bldc-shooter/specs/ammo-feed.
+// reports back with the matching event.
 //
 // count is the rounds left as entered at reload; 0 means "empty or unknown". It drops only on a
 // confirmed shot and never below 0. A miss with count > 0 re-indexes and retries once, a second miss

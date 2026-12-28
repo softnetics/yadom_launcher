@@ -32,7 +32,7 @@ def cyl(d, length, at=(0, 0, 0), into=(0, 0, -1), back=0.0):
 
 
 def insert(at, into=(0, 0, -1), kind=INSERT_M3x6x5, through=False):
-    """Heat-set insert hole (memory cad-standard-parts): Ø hole x depth, +1 mm opening clearance."""
+    """Heat-set insert hole: Ø hole x depth, +1 mm opening clearance."""
     return cyl(kind["hole"], (60.0 if through else kind["depth"]), at, into, back=1.0)
 
 

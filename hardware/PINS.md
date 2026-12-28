@@ -1,4 +1,7 @@
-# Rebuild pin map: XIAO ESP32-S3 (task 4.1)
+# Rebuild pin map: XIAO ESP32-S3
+
+> Partly out of date. The drum indexer (D2) and its 6 V supply are gone: rounds now drop from a gravity hopper, so D2 is
+> free. The boards sit in the fixed base, not on the pan stage; `HARNESS.md` has the current wire runs.
 
 13 signals. The XIAO has 11 edge pins plus 4 JTAG pads on the underside (GPIO39-42), which work as plain
 GPIO because the S3 debugs over its built-in USB-Serial/JTAG. All 13 fit, with 2 spare.

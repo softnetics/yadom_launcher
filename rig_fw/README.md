@@ -11,7 +11,7 @@ XIAO ESP32-S3, controlled over USB serial. **Builds and passes the host tests; n
 | XIAO D3 (GPIO4) | MOSFET module input | no resistor: plug in USB before the 24 V, so the pin is driven first |
 | XIAO GND | ESC signal GND and MOSFET module GND | common ground; keep the signal wires short |
 | 24 V supply | ESC power pads, MOSFET module power in | ESC label must say 3-6S; trim the supply to 24.0 V, never above 25.2; fit the capacitor that ships with the ESC on its pads |
-| MOSFET module out | solenoid, **24 V version** (AS00373) | no flyback diode (user's choice 2026-12-23): if the module fails it stays on and the solenoid heats, so switch the 24 V off after a session |
+| MOSFET module out | solenoid, **24 V version** (AS00373) | our rig has no flyback diode; **fit one across the solenoid if you build this**. If the module fails it stays on and the solenoid heats, so switch the 24 V off after a session |
 | XIAO USB | PC | power and console; do not connect the ESC's 5 V; never 24 V to the XIAO |
 
 The ESC must answer bidirectional DShot: a BLHeli_S ("BLS") board needs Bluejay (esc-configurator.com, through a flight
