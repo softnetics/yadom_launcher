@@ -111,6 +111,7 @@ rig_fw/build_sim/
 /openspec/
 /docs/memory/
 /docs/history.md
+/docs/button-notes.md
 /docs/order-list-*
 /docs/research-*
 /.claude/*
@@ -125,5 +126,12 @@ rig_fw/build_sim/
 /cad/assem/rig/history.json
 /cad/assem/rig/*.glb
 /cad/v2/rig_viewer_v46.*
+/cad/v2/rig_film*
+/cad/v2/film/
+/test/rig_film_test.mjs
+/cad/button/out/
+/cad/button/bake_hnt.py
+/cad/assem/button/
 /cad/print/v40_2026-12-22/
 sdkconfig.pre-ota
+/.claude/skills/cad-bench/SKILL.md

@@ -30,6 +30,7 @@ Steps 1-2 run in the current firmware. Steps 3-4 run in the test rig firmware an
 | `cad/v2/` CAD, rev D4 | Modelled and checked for collisions; not printed. The hopper is still too tall |
 | `cad/print/v46_2026-12-22/` test rig | Ready to print; not printed yet |
 | `button/`, `button_s3/`, `dashboard/` | From the first build, still current |
+| `cad/button/` button enclosure | Modelled and checked; not printed yet |
 
 Known gaps:
 
@@ -46,10 +47,12 @@ Known gaps:
 | `main/` | Launcher firmware (XIAO ESP32-S3, ESP-IDF) |
 | `rig_fw/` | Bench test rig firmware, controlled over USB |
 | `button/`, `button_s3/` | Desk button firmware for the XIAO ESP32-C3 and S3 |
+| `button_s3_ledtest/` | Small LED test for the S3 button |
 | `common/` | Radio protocol shared by the launcher and the buttons |
 | `dashboard/` | Local web dashboard: floor plan, buttons, press log (Python standard library) |
 | `cad/v2/` | Parametric CAD in Python (build123d) |
-| `cad/print/` | STL, STEP and 3MF files of the test rig |
+| `cad/button/` | Enclosure of the desk button |
+| `cad/print/` | Print files of the test rig and the button, Bambu Studio presets |
 | `hardware/` | Parts list, dimensions, pin map, harness and wiring |
 | `tools/` | Emulator, calibration and simulation scripts |
 | `test/` | Tests that run on a PC |
@@ -110,6 +113,7 @@ Codes such as "design D11" or "task 6.11" in comments point to our internal desi
 
 - [Launcher firmware](main/README.md)
 - [Desk button](button/README.md)
+- [Desk button enclosure](cad/button/README.md)
 - [Dashboard](dashboard/README.md)
 - [Test rig firmware](rig_fw/README.md)
 - [CAD specification](cad/v2/SPEC.md)
