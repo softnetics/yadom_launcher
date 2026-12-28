@@ -1,0 +1,68 @@
+{
+ "title": "แท่นยิงยาดม: หมุน แยกชิ้น ประกอบ ยิง",
+ "aspect": "16:9",
+ "background": "#0d1217",
+ "start": {
+  "view": "iso",
+  "variants": {
+   "skew": 20,
+   "stand": 15
+  },
+  "turn": -30
+ },
+ "steps": [
+  {
+   "at": 0,
+   "dur": 5,
+   "do": "orbit",
+   "deg": 150
+  },
+  {
+   "at": 4.5,
+   "dur": 2.5,
+   "do": "explode",
+   "to": 1
+  },
+  {
+   "at": 5,
+   "dur": 7,
+   "do": "orbit",
+   "deg": 90
+  },
+  {
+   "at": 8.5,
+   "dur": 2.5,
+   "do": "explode",
+   "to": 0
+  },
+  {
+   "at": 12,
+   "dur": 1.8,
+   "do": "view",
+   "view": "iso",
+   "zoom": 1.25
+  },
+  {
+   "at": 13,
+   "dur": 1,
+   "do": "ghost",
+   "sections": [
+    "wheel_a",
+    "hardware"
+   ]
+  },
+  {
+   "at": 14,
+   "do": "play",
+   "motion": "shot",
+   "loops": 2
+  },
+  {
+   "at": 14.2,
+   "dur": 8,
+   "do": "orbit",
+   "deg": -35
+  }
+ ],
+ "total": 24
+}

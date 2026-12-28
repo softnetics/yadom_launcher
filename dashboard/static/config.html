@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Office Dashboard · ตั้งค่า</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Office Dashboard</h1>
+  <nav></nav>
+  <span id="shooter-badge" class="badge">เครื่องยิง: …</span>
+</header>
+<main>
+  <section class="card">
+    <svg class="map" id="map"></svg>
+    <div class="note" id="hint" hidden></div>
+  </section>
+  <aside>
+    <div class="card">
+      <div class="step">
+        <h3>1. แผนผัง office</h3>
+        <input type="file" id="plan" accept="image/png,image/jpeg,image/webp">
+        <div class="muted" id="plan-info"></div>
+      </div>
+      <div class="step">
+        <h3>2. สเกล</h3>
+        <button id="b-scale">คลิก 2 จุดบนแผนผัง</button>
+        <div class="row" style="margin-top:6px">
+          <label>ระยะระหว่าง 2 จุด (ม.) <input type="number" step="0.01" min="0" id="scale-m"></label>
+        </div>
+        <button class="primary" id="b-scale-save" disabled>บันทึกสเกล</button>
+        <div class="muted" id="scale-info"></div>
+      </div>
+      <div class="step">
+        <h3>3. จุด (0, 0)</h3>
+        <button id="b-origin">คลิกเลือกจุดบนแผนผัง</button>
+        <div class="muted">ปุ่มและเครื่องยิงที่วางไว้แล้วอยู่ที่เดิมบนแผนผัง แค่ตัวเลขเปลี่ยน</div>
+      </div>
+      <div class="step">
+        <h3>4. เครื่องยิง</h3>
+        <button id="b-place">คลิกจุดที่ตั้งเครื่องยิง</button>
+        <button id="b-aim">คลิกทิศที่เครื่องยิงหัน</button>
+        <div class="row" style="margin-top:6px">
+          <label>x (ม.) <input type="number" step="0.05" id="s-x"></label>
+          <label>y (ม.) <input type="number" step="0.05" id="s-y"></label>
+        </div>
+        <div class="row">
+          <label>ทิศ (องศา, 0 = ขวา, 90 = ขึ้น) <input type="number" step="1" id="s-h"></label>
+          <label>ฐานสูงจากพื้น (ม.) <input type="number" step="0.01" id="s-base"></label>
+        </div>
+        <button class="primary" id="b-shooter-save">บันทึกเครื่องยิง</button>
+      </div>
+      <div class="step">
+        <h3>5. ที่อยู่เครื่องยิง</h3>
+        <label>URL <input type="url" id="s-url" placeholder="http://192.0.2.x"></label>
+        <button id="b-url-save">บันทึก URL</button>
+        <label>หรือหาจาก MAC <input type="text" id="s-mac" placeholder="aa:bb:cc:dd:ee:ff"></label>
+        <button id="b-find">ค้นหาในวงนี้</button>
+        <div class="muted" id="addr-msg"></div>
+      </div>
+    </div>
+  </aside>
+</main>
+<script src="/map.js"></script>
+<script src="/config.js"></script>
+</body>
+</html>

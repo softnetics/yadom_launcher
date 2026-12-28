@@ -1,0 +1,113 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><title>จำลองการยิง + DShot</title>
+<style>
+*{box-sizing:border-box}body{font:14px/1.45 var(--font-sans);color:var(--foreground)}
+h3{font-size:14px;font-weight:600;margin:0}small,.dim{color:var(--muted-foreground);font-size:12.5px}
+.top{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:10px}.top b{font-size:20px;font-weight:600;display:block;line-height:1.25}
+.bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--border);border-radius:7px;padding:4px 11px;cursor:pointer}
+button:hover{border-color:var(--primary)}button[aria-pressed=true]{border-color:var(--primary);background:color-mix(in srgb,var(--primary) 18%,var(--card))}
+#play{min-width:76px;background:var(--primary);color:var(--primary-foreground);font-weight:600}
+#at{flex:1;min-width:150px;accent-color:var(--primary)}#now{min-width:84px;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.sep{width:1px;height:22px;background:var(--border);margin:0 4px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}.c{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:10px 12px;min-width:0}
+.wide{grid-column:1/-1}.h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.h .r{margin-left:auto}
+svg{display:block;width:100%}svg text{font:11.5px var(--font-sans);fill:var(--muted-foreground)}svg text.b{fill:var(--foreground);font-weight:600}
+.grid{stroke:var(--border)}.cur{stroke:var(--foreground);stroke-opacity:.7}.ln{fill:none;stroke-linejoin:round}
+.key i{display:inline-block;width:14px;border-top:3px solid;vertical-align:middle;margin:0 5px 0 10px}
+ul{margin:4px 0 0;padding-left:18px}li{margin:2px 0}
+</style></head><body>
+<div class="top" id="top"></div>
+<div class="bar"><button id="play">เล่น</button><button data-s="0.01">1/100</button><button data-s="0.05">1/20</button><button data-s="0.2">1/5</button><button data-s="1">เวลาจริง</button>
+<span class="sep"></span><button data-j="spin">เริ่มหมุน</button><button data-j="push">ดัน</button><button data-j="nip">ลูกเข้าล้อ</button><button data-j="low">รอบต่ำสุด</button>
+<input type="range" id="at" step="1" aria-label="เวลา"><span id="now"></span></div>
+<div class="g">
+<div class="c"><div class="h"><h3>แท่นยิง</h3><small id="what"></small></div><svg id="rig" viewBox="0 0 400 220" role="img" aria-label="ภาพจำลองแท่นยิงมองจากด้านบน"></svg></div>
+<div class="c"><div class="h"><h3>สาย DShot ของ ESC</h3><span class="r"><button data-w="0">A</button> <button data-w="1">B</button></span></div><svg id="wire" viewBox="0 0 400 190" role="img" aria-label="สัญญาณบนสาย DShot"></svg><small id="said"></small></div>
+<div class="c wide"><div class="h"><h3>ความเร็วล้อ (rpm)</h3><small class="key"><i style="border-color:var(--chart-1)"></i>A<i style="border-color:var(--chart-2)"></i>B</small><span class="r"><button data-z="shot">ช่วงยิง</button> <button data-z="all">ทั้งหมด</button></span></div><svg id="rpm" height="170"></svg>
+<div class="h" style="margin-top:8px"><h3>ค่าคันเร่ง DShot ที่ส่งทุก 1 ms</h3><small>0 = หยุด, 48-2,047 = คันเร่ง</small></div><svg id="val" height="150"></svg></div>
+<div class="c wide"><h3>อะไรจริง อะไรจำลอง</h3><ul class="dim"><li>จริง: firmware <b>rig_fw</b> ตัวเดียวกับที่จะ flash รันบน ESP32-S3 จำลอง และค่า DShot ทุกเฟรมที่มันส่ง</li>
+<li>จำลอง: คำตอบของ ESC, มอเตอร์, โซลินอยด์ และลูกยาดม ล้อ A กับ B เส้นทับกันเพราะใช้แบบจำลองมอเตอร์ชุดเดียวกัน</li>
+<li>สมมติฐาน: โซลินอยด์ดันถึงล้อใน 30 ms และลูกผ่านล้อใน 6 ms ตำแหน่งลูกในภาพเป็นภาพประกอบ</li>
+<li>ยังไม่ได้วัด: คุณภาพสัญญาณ สายไฟ และมอเตอร์จริง</li></ul><small id="made"></small></div>
+</div>
+<script>
+const D=/*DATA*/null,$=s=>document.querySelector(s),NS='http://www.w3.org/2000/svg',T0=D.t[0],T1=D.t.at(-1),f=n=>Math.round(n).toLocaleString('en-US');
+const el=(p,t,a,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!==undefined)e.textContent=x;p.append(e);return e};
+const at=t=>{let lo=0,hi=D.t.length-1;while(lo<hi){const m=lo+hi+1>>1;D.t[m]<=t?lo=m:hi=m-1}return lo};
+const val=w=>D.w[w].frame.map(x=>x>>5),V=[val(0),val(1)],i0=at(0);
+let low=i0;for(let i=i0;i<D.t.length;i++)if(D.w[0].rpm[i]<D.w[0].rpm[low])low=i;
+const before=D.w[0].rpm[i0],dip=(1-D.w[0].rpm[low]/before)*100,JUMP={spin:D.t[Math.max(0,V[0].findIndex(v=>v>=48)-20)],push:-10,nip:D.nip[0]-3,low:D.t[low]-3};
+[[D.v.toFixed(1)+' m/s','ลูกออกจากล้อ'],[(0.5*0.012*D.v**2).toFixed(2)+' J','พลังงาน (12 g)'],[f(before)+' rpm','รอบก่อนดัน'],[dip.toFixed(1)+'%','รอบตกตอนยิง'],[D.sol[1]+' ms','เปิดโซลินอยด์'],[D.bad+' เฟรม','DShot ที่ ESC ปฏิเสธ']].forEach(([b,s])=>{const d=document.createElement('div'),x=document.createElement('b'),y=document.createElement('small');x.textContent=b;y.textContent=s;d.append(x,y);$('#top').append(d)});
+$('#made').textContent='จำลองเมื่อ '+D.at+' น. สร้างใหม่ด้วย python tools/rig_sim_record.py';
+// wheel angle in degrees, integrated from rpm
+const ANG=D.w.map(w=>{let a=0;return w.rpm.map((r,i)=>a+=r*0.006*(i?D.t[i]-D.t[i-1]:0))});
+
+// --- rig, mm, seen from above; the nip is at x=0
+const R=$('#rig'),S=1.72,X=x=>232+x*S,Y=y=>110+y*S;
+el(R,'line',{class:'grid',x1:10,x2:390,y1:Y(0),y2:Y(0),'stroke-dasharray':'2 5'});
+const push=el(R,'g'),box=el(R,'rect',{x:8,y:Y(-11),width:30,height:22*S,rx:4,fill:'var(--muted)',stroke:'var(--border)'});
+el(push,'rect',{x:X(-185),y:Y(-2.5),width:85*S,height:5*S,rx:2,fill:'var(--muted-foreground)'});
+const round=el(R,'g');el(round,'rect',{x:X(-65),y:Y(-8.5),width:65*S,height:17*S,rx:9,fill:'var(--chart-3)'});el(round,'rect',{x:X(-20),y:Y(-8.5),width:3,height:17*S,fill:'var(--card)','fill-opacity':.5});
+const wheels=[-1,1].map((d,k)=>{const cy=d*(22.5+7.9),g=el(R,'g');el(g,'circle',{cx:0,cy:0,r:22.5*S,fill:'var(--card)',stroke:`var(--chart-${k+1})`,'stroke-width':7});for(let i=0;i<3;i++)el(g,'line',{x1:0,y1:0,x2:17*S*Math.cos(i*2.094),y2:17*S*Math.sin(i*2.094),stroke:`var(--chart-${k+1})`,'stroke-width':3});
+ el(R,'text',{class:'b',x:X(27),y:Y(cy)+4},'ล้อ '+'AB'[k]);return{g,cy,d}});
+const sol=el(R,'text',{x:8,y:Y(-11)-7},'โซลินอยด์');
+function rig(t,i){
+ wheels.forEach((w,k)=>w.g.setAttribute('transform',`translate(${X(0)} ${Y(w.cy)}) rotate(${(-w.d*ANG[k][i])%360})`));   // both surfaces move forward at the nip
+ const [a,b]=D.nip,start=-35;let x=t<=0?start:t<a?start*(1-(t/a)**2):t<b?65*(t-a)/(b-a):65+D.v*(t-b);
+ round.setAttribute('transform',`translate(${x*S} 0)`);round.style.opacity=x>150?0:1;
+ const p=t<=0?0:t<D.sol[1]?Math.min(1,(t/a)**2):Math.max(0,1-(t-D.sol[1])/60);push.setAttribute('transform',`translate(${p*-start*S} 0)`);
+ const on=t>=0&&t<D.sol[1];box.setAttribute('fill',on?'var(--chart-2)':'var(--muted)');sol.textContent='โซลินอยด์ '+(on?'ON':'OFF');
+ $('#what').textContent=t<0?(D.w[0].rpm[i]<before*.98?'กำลังเร่งรอบ':'รอบนิ่งแล้ว รอดัน'):t<a?'โซลินอยด์กำลังดัน':t<b?'ลูกผ่านระหว่างล้อ':D.w[0].rpm[i]<before*.98?'ลูกออกแล้ว กำลังเร่งรอบคืน':'รอบกลับมาแล้ว';
+}
+
+// --- one frame on the wire; x in us
+let W=0;const TK=1/40,ux=u=>22+u*(370/146),HI=62,LO=112;
+function wave(i){
+ const g=$('#wire'),fr=D.w[W].frame[i],rp=D.w[W].reply[i];g.replaceChildren();
+ el(g,'text',{x:0,y:HI+4},'3.3');el(g,'text',{x:0,y:LO+4},'0 V');
+ let u=0,p=`M${ux(-1)} ${HI}`;
+ for(let b=15;b>=0;b--){const one=fr>>b&1,l=(one?100:50)*TK,e=133*TK;p+=`L${ux(u)} ${HI}V${LO}H${ux(u+l)}V${HI}H${ux(u+e)}`;el(g,'text',{x:ux(u+e/2),y:HI-10,'text-anchor':'middle',class:one?'b':''},one);u+=e}
+ el(g,'path',{class:'ln',d:p,stroke:`var(--chart-${W+1})`,'stroke-width':2});
+ const bit=133*TK,span=(a,b,s,y)=>{el(g,'path',{class:'ln',d:`M${ux(a)+1} ${LO+10}v5H${ux(b)-1}v-5`,stroke:'var(--muted-foreground)'});el(g,'text',{x:(ux(a)+ux(b))/2,y:LO+(y||30),'text-anchor':'middle'},s)};
+ span(0,11*bit,'คันเร่ง 11 บิต');span(11*bit,12*bit,'T',30);span(12*bit,16*bit,'เช็ก');
+ el(g,'text',{x:ux(8*bit),y:20,'text-anchor':'middle',class:'b'},'firmware ส่ง');
+ let erpm=null,q=`M${ux(u)} ${HI}`;
+ if(rp){u+=30;const s=u;let lev=0,v=0,n=0;q+=`H${ux(u)}`;for(const r of rp){const k=Math.round(r/(40e6/375e3));q+=`V${lev?HI:LO}H${ux(u+r*TK)}`;u+=r*TK;for(let j=0;j<k;j++){v=v*2+lev;n++}lev^=1}
+  q+=`V${HI}H${ux(146)}`;while(n<21){v=v*2+1;n++}
+  const G=[25,27,18,19,29,21,22,23,26,9,10,11,30,13,14,15],c=(v^v>>1)&0xFFFFF;let w=0;for(const k of[15,10,5,0])w=w<<4|G.indexOf(c>>k&31);w>>=4;erpm=w===0xFFF?0:60e6/((w&511)<<(w>>9));
+  span(s,s+21/0.375,'รอบมอเตอร์ 21 บิต');el(g,'text',{x:ux(s+28),y:20,'text-anchor':'middle',class:'b'},'ESC ตอบ')}
+ else q+=`H${ux(146)}`;
+ el(g,'path',{class:'ln',d:q,stroke:'var(--chart-3)','stroke-width':2});
+ el(g,'text',{x:ux(0),y:176},'0');[50,100].forEach(k=>el(g,'text',{x:ux(k),y:176,'text-anchor':'middle'},k));el(g,'text',{x:392,y:176,'text-anchor':'end'},'140 µs');
+ const v=fr>>5;$('#said').textContent=`ส่งค่า ${f(v)} = ${v>=48?((v-47)/20).toFixed(1)+'% คันเร่ง':v?'คำสั่งทิศหมุน':'หยุด'} · ESC ตอบ ${erpm===null?'ไม่มีคำตอบ':f(erpm)+' eRPM ÷ 7 = '+f(erpm/7)+' rpm'}`;
+}
+
+// --- charts over time
+let zoom='shot',charts=[];const range=()=>zoom==='shot'?[-50,400]:[T0,T1];
+function chart(id,rows,H,ticks,marks){
+ const s=$(id),Wd=s.clientWidth,[a,b]=range(),L=46,Rr=10,x=t=>L+(t-a)/(b-a)*(Wd-L-Rr),y=v=>H-22-v/ticks.at(-1)*(H-34);s.setAttribute('viewBox',`0 0 ${Wd} ${H}`);s.replaceChildren();
+ ticks.forEach(v=>{el(s,'line',{class:'grid',x1:L,x2:Wd-Rr,y1:y(v),y2:y(v)});el(s,'text',{x:L-6,y:y(v)+4,'text-anchor':'end'},f(v))});
+ el(s,'rect',{x:x(0),y:12,width:x(D.sol[1])-x(0),height:H-34,fill:'var(--foreground)','fill-opacity':.07});if(marks)el(s,'text',{x:x(0)+(zoom==='shot'?4:-4),y:22,'text-anchor':zoom==='shot'?'start':'end'},'โซลินอยด์ ON');
+ for(let t=Math.ceil(a/(zoom==='shot'?100:500))*(zoom==='shot'?100:500);t<=b;t+=zoom==='shot'?100:500)el(s,'text',{x:x(t),y:H-6,'text-anchor':t+30>=b?'end':'middle'},f(t||0)+(t===0?' ms':''));
+ rows.forEach((r,k)=>{const pts=[];D.t.forEach((t,i)=>{if(t>=a&&t<=b)pts.push(x(t).toFixed(1)+','+y(r[i]).toFixed(1))});el(s,'polyline',{class:'ln',points:pts.join(' '),stroke:`var(--chart-${k+1})`,'stroke-width':k?1.8:5,'stroke-opacity':k?1:.55})});
+ const cur=el(s,'line',{class:'cur',y1:12,y2:H-22}),lab=el(s,'text',{class:'b',y:H-28});
+ s.style.cursor='crosshair';const go=e=>{stop();seek(a+(e.clientX-s.getBoundingClientRect().left-L)/(Wd-L-Rr)*(b-a))};s.onpointerdown=e=>{s.setPointerCapture(e.pointerId);go(e)};s.onpointermove=e=>{if(e.buttons)go(e)};
+ return(t,i)=>{const h=t<a||t>b;cur.style.display=lab.style.display=h?'none':'';if(h)return;cur.setAttribute('x1',x(t));cur.setAttribute('x2',x(t));const right=x(t)>Wd-90;lab.setAttribute('x',x(t)+(right?-6:6));lab.setAttribute('text-anchor',right?'end':'start');lab.textContent=f(rows[W][i])};
+}
+function layout(){const m=Math.max(...V[0].filter((_,i)=>D.t[i]>range()[0]&&D.t[i]<range()[1])),q=Math.ceil(m/100)*100;charts=[chart('#rpm',[D.w[0].rpm,D.w[1].rpm],170,[0,2000,4000,6000],1),chart('#val',V,150,[0,q/2,q])];show()}
+
+let now=-40,playing=false,speed=.05,last=0,seen=-1;
+function show(){now=Math.max(T0,Math.min(T1,now));const i=at(now);rig(now,i);if(i!==seen||W!==show.w){wave(i);seen=i;show.w=W}charts.forEach(c=>c(now,i));$('#at').value=now;$('#now').textContent=now.toFixed(speed<.1?1:0)+' ms'}
+const seek=t=>{now=t;show()},stop=()=>{playing=false;$('#play').textContent='เล่น'};
+function tick(p){if(!playing)return;now+=Math.min(100,p-last)*speed;last=p;const end=zoom==='shot'?400:T1;if(now>=end){now=end;stop()}show();if(playing)requestAnimationFrame(tick)}
+function play(){if(now>=(zoom==='shot'?400:T1)-1)now=range()[0];playing=true;$('#play').textContent='หยุด';last=performance.now();requestAnimationFrame(tick)}
+const mark=(a,v)=>document.querySelectorAll(`[data-${a}]`).forEach(b=>b.setAttribute('aria-pressed',b.dataset[a]===String(v)));
+$('#at').min=T0;$('#at').max=T1;$('#at').oninput=e=>{stop();seek(+e.target.value)};$('#play').onclick=()=>playing?stop():play();
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{speed=+b.dataset.s;mark('s',b.dataset.s)});
+document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{W=+b.dataset.w;mark('w',W);show()});
+document.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{zoom=b.dataset.z;mark('z',zoom);layout()});
+document.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{const t=JUMP[b.dataset.j],z=t<-50?'all':'shot';if(z!==zoom){zoom=z;mark('z',z);layout()}stop();seek(t)});
+addEventListener('keydown',e=>{if(e.target.tagName==='BUTTON'||e.target.tagName==='INPUT')return;if(e.key===' '){e.preventDefault();$('#play').click()}if(e.key==='ArrowLeft'){stop();seek(Math.ceil(now)-1)}if(e.key==='ArrowRight'){stop();seek(Math.floor(now)+1)}});
+let ww=innerWidth;addEventListener('resize',()=>{if(innerWidth!==ww){ww=innerWidth;layout()}});
+mark('s','0.05');mark('w',0);mark('z','shot');layout();
+</script></body></html>

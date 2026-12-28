@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" font-family="'Leelawadee UI','Noto Sans Thai',sans-serif"><title>Rig wiring: XIAO, ESC, MOSFET module, solenoid</title><rect width="1000" height="750" rx="10" fill="#fff"/>
+<polyline points="420,130 420,165" fill="none" stroke="#d22f2f" stroke-width="5" stroke-linejoin="round" />
+<polyline points="100,250 100,165 760,165 760,250" fill="none" stroke="#d22f2f" stroke-width="5" stroke-linejoin="round" />
+<circle cx="420" cy="165" r="6" fill="#d22f2f"/>
+<polyline points="580,130 580,195" fill="none" stroke="#1c2430" stroke-width="5" stroke-linejoin="round" />
+<polyline points="160,250 160,195 820,195 820,250" fill="none" stroke="#1c2430" stroke-width="5" stroke-linejoin="round" />
+<circle cx="580" cy="195" r="6" fill="#1c2430"/>
+<polyline points="100,225 125,225" fill="none" stroke="#d22f2f" stroke-width="2.5" stroke-linejoin="round" />
+<polyline points="125,213 125,237" fill="none" stroke="#1c2430" stroke-width="3" stroke-linejoin="round" />
+<polyline points="134,213 134,237" fill="none" stroke="#1c2430" stroke-width="3" stroke-linejoin="round" />
+<polyline points="134,225 160,225" fill="none" stroke="#1c2430" stroke-width="2.5" stroke-linejoin="round" />
+<text x="172" y="230" text-anchor="start" font-size="13" fill="#1c2430" font-weight="400">C ที่แถมกับ ESC</text>
+<polyline points="300,370 430,370" fill="none" stroke="#1f6fd6" stroke-width="3" stroke-linejoin="round" />
+<polyline points="300,400 430,400" fill="none" stroke="#1a8f4c" stroke-width="3" stroke-linejoin="round" />
+<polyline points="570,400 700,400" fill="none" stroke="#1c2430" stroke-width="2.5" stroke-linejoin="round" />
+<polyline points="610,400 610,640 370,640 370,430 300,430" fill="none" stroke="#1c2430" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="610" cy="400" r="5" fill="#1c2430"/>
+<polyline points="430,460 400,460 400,610 650,610 650,430 700,430" fill="none" stroke="#d97706" stroke-width="3" stroke-linejoin="round" />
+<rect x="350" y="50" width="300" height="80" rx="8" fill="#fdf0d5" stroke="#4a5568" stroke-width="1.5"/>
+<text x="500" y="78" text-anchor="middle" font-size="16" fill="#1c2430" font-weight="700">Power supply 24 V 150 W</text>
+<circle cx="420" cy="130" r="6" fill="#d22f2f"/>
+<text x="420" y="117" text-anchor="middle" font-size="14" fill="#1c2430" font-weight="700">V+</text>
+<circle cx="580" cy="130" r="6" fill="#1c2430"/>
+<text x="580" y="117" text-anchor="middle" font-size="14" fill="#1c2430" font-weight="700">V−</text>
+<rect x="60" y="250" width="240" height="220" rx="8" fill="#e6effb" stroke="#4a5568" stroke-width="1.5"/>
+<text x="180" y="312" text-anchor="middle" font-size="16" fill="#1c2430" font-weight="700">ESC SpeedyBee 4-in-1</text>
+<text x="180" y="332" text-anchor="middle" font-size="13" fill="#d22f2f" font-weight="400">ฉลากต้องระบุ 3-6S</text>
+<text x="100" y="272" text-anchor="middle" font-size="18" fill="#d22f2f" font-weight="700">+</text>
+<text x="160" y="272" text-anchor="middle" font-size="18" fill="#1c2430" font-weight="700">−</text>
+<circle cx="300" cy="370" r="5" fill="#1f6fd6"/>
+<text x="288" y="375" text-anchor="end" font-size="14" fill="#1c2430" font-weight="400">สัญญาณ M1</text>
+<circle cx="300" cy="400" r="5" fill="#1a8f4c"/>
+<text x="288" y="405" text-anchor="end" font-size="14" fill="#1c2430" font-weight="400">สัญญาณ M2</text>
+<circle cx="300" cy="430" r="5" fill="#1c2430"/>
+<text x="288" y="435" text-anchor="end" font-size="14" fill="#1c2430" font-weight="400">GND</text>
+<text x="75" y="405" text-anchor="start" font-size="12" fill="#6b7480" font-weight="400">5V: ไม่ต่อ</text>
+<polyline points="100,470 100,540" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round" />
+<polyline points="115,470 115,540" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round" />
+<polyline points="130,470 130,540" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round" />
+<circle cx="115" cy="575" r="42" fill="#fff" stroke="#1f6fd6" stroke-width="3"/>
+<text x="115" y="572" text-anchor="middle" font-size="13" fill="#1c2430" font-weight="400">มอเตอร์</text>
+<text x="115" y="592" text-anchor="middle" font-size="18" fill="#1f6fd6" font-weight="700">A</text>
+<polyline points="230,470 230,540" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round" />
+<polyline points="245,470 245,540" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round" />
+<polyline points="260,470 260,540" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round" />
+<circle cx="245" cy="575" r="42" fill="#fff" stroke="#1a8f4c" stroke-width="3"/>
+<text x="245" y="572" text-anchor="middle" font-size="13" fill="#1c2430" font-weight="400">มอเตอร์</text>
+<text x="245" y="592" text-anchor="middle" font-size="18" fill="#1a8f4c" font-weight="700">B</text>
+<text x="115" y="463" text-anchor="middle" font-size="12" fill="#1c2430" font-weight="400">ช่อง M1</text>
+<text x="245" y="463" text-anchor="middle" font-size="12" fill="#1c2430" font-weight="400">ช่อง M2</text>
+<rect x="430" y="315" width="140" height="270" rx="8" fill="#e9f7ee" stroke="#4a5568" stroke-width="1.5"/>
+<rect x="475" y="303" width="50" height="30" rx="8" fill="#cbd2da" stroke="#4a5568" stroke-width="1.5"/>
+<text x="500" y="323" text-anchor="middle" font-size="12" fill="#1c2430" font-weight="700">USB</text>
+<text x="500" y="290" text-anchor="middle" font-size="13" fill="#1c2430" font-weight="400">↑ เสียบคอม (ไฟเลี้ยง + คำสั่ง)</text>
+<text x="500" y="575" text-anchor="middle" font-size="10.5" fill="#1c2430" font-weight="700">XIAO ESP32-S3 (มองจากบน)</text>
+<circle cx="430" cy="370" r="5" fill="#1f6fd6"/>
+<text x="440" y="375" text-anchor="start" font-size="13" fill="#1c2430" font-weight="700">D0 GPIO1</text>
+<circle cx="430" cy="400" r="5" fill="#1a8f4c"/>
+<text x="440" y="405" text-anchor="start" font-size="13" fill="#1c2430" font-weight="700">D1 GPIO2</text>
+<circle cx="430" cy="430" r="5" fill="#b8c0ca"/>
+<text x="440" y="435" text-anchor="start" font-size="13" fill="#6b7480" font-weight="400">D2</text>
+<circle cx="430" cy="460" r="5" fill="#d97706"/>
+<text x="440" y="465" text-anchor="start" font-size="13" fill="#1c2430" font-weight="700">D3 GPIO4</text>
+<circle cx="430" cy="490" r="5" fill="#b8c0ca"/>
+<text x="440" y="495" text-anchor="start" font-size="13" fill="#6b7480" font-weight="400">D4</text>
+<circle cx="430" cy="520" r="5" fill="#b8c0ca"/>
+<text x="440" y="525" text-anchor="start" font-size="13" fill="#6b7480" font-weight="400">D5</text>
+<circle cx="430" cy="550" r="5" fill="#b8c0ca"/>
+<text x="440" y="555" text-anchor="start" font-size="13" fill="#6b7480" font-weight="400">D6</text>
+<circle cx="570" cy="370" r="5" fill="#b8c0ca"/>
+<text x="560" y="375" text-anchor="end" font-size="13" fill="#6b7480" font-weight="400">5V</text>
+<circle cx="570" cy="400" r="5" fill="#1c2430"/>
+<text x="560" y="405" text-anchor="end" font-size="13" fill="#1c2430" font-weight="700">GND</text>
+<circle cx="570" cy="430" r="5" fill="#b8c0ca"/>
+<text x="560" y="435" text-anchor="end" font-size="13" fill="#6b7480" font-weight="400">3V3</text>
+<circle cx="570" cy="460" r="5" fill="#b8c0ca"/>
+<text x="560" y="465" text-anchor="end" font-size="13" fill="#6b7480" font-weight="400">D10</text>
+<circle cx="570" cy="490" r="5" fill="#b8c0ca"/>
+<text x="560" y="495" text-anchor="end" font-size="13" fill="#6b7480" font-weight="400">D9</text>
+<circle cx="570" cy="520" r="5" fill="#b8c0ca"/>
+<text x="560" y="525" text-anchor="end" font-size="13" fill="#6b7480" font-weight="400">D8</text>
+<circle cx="570" cy="550" r="5" fill="#b8c0ca"/>
+<text x="560" y="555" text-anchor="end" font-size="13" fill="#6b7480" font-weight="400">D7</text>
+<rect x="700" y="250" width="240" height="220" rx="8" fill="#f3eafa" stroke="#4a5568" stroke-width="1.5"/>
+<text x="820" y="325" text-anchor="middle" font-size="16" fill="#1c2430" font-weight="700">โมดูล MOSFET</text>
+<text x="820" y="345" text-anchor="middle" font-size="13" fill="#1c2430" font-weight="400">สวิตช์ของ solenoid</text>
+<text x="760" y="273" text-anchor="middle" font-size="14" fill="#d22f2f" font-weight="700">DC+</text>
+<text x="820" y="273" text-anchor="middle" font-size="14" fill="#1c2430" font-weight="700">DC−</text>
+<circle cx="700" cy="400" r="5" fill="#1c2430"/>
+<text x="712" y="405" text-anchor="start" font-size="14" fill="#1c2430" font-weight="400">GND</text>
+<circle cx="700" cy="430" r="5" fill="#d97706"/>
+<text x="712" y="435" text-anchor="start" font-size="14" fill="#1c2430" font-weight="400">สัญญาณ (TRIG/PWM)</text>
+<polyline points="760,470 760,560" fill="none" stroke="#d22f2f" stroke-width="4" stroke-linejoin="round" />
+<polyline points="880,470 880,560" fill="none" stroke="#1c2430" stroke-width="4" stroke-linejoin="round" />
+<text x="760" y="462" text-anchor="middle" font-size="13" fill="#d22f2f" font-weight="700">OUT+</text>
+<text x="880" y="462" text-anchor="middle" font-size="13" fill="#1c2430" font-weight="700">OUT−</text>
+<polyline points="760,515 880,515" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M832 503V527L812 515Z" fill="#fff" stroke="#6b7480" stroke-width="2"/>
+<polyline points="811,503 811,527" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round" />
+<text x="820" y="497" text-anchor="middle" font-size="12" fill="#6b7480" font-weight="400">SS34 (แนะนำ)</text>
+<text x="820" y="543" text-anchor="middle" font-size="12" fill="#6b7480" font-weight="400">ขีดหันไป OUT+</text>
+<rect x="715" y="560" width="210" height="75" rx="8" fill="#fff3e0" stroke="#4a5568" stroke-width="1.5"/>
+<text x="820" y="593" text-anchor="middle" font-size="15" fill="#1c2430" font-weight="700">Solenoid JF-0826B 24 V</text>
+<text x="820" y="614" text-anchor="middle" font-size="13" fill="#1c2430" font-weight="400">2 สาย สลับได้ ไม่มีขั้ว</text>
+<polyline points="60,695 88,695" fill="none" stroke="#d22f2f" stroke-width="4" stroke-linejoin="round" />
+<text x="96" y="700" text-anchor="start" font-size="14" fill="#1c2430" font-weight="400">+24 V</text>
+<polyline points="170,695 198,695" fill="none" stroke="#1c2430" stroke-width="4" stroke-linejoin="round" />
+<text x="206" y="700" text-anchor="start" font-size="14" fill="#1c2430" font-weight="400">GND ร่วม</text>
+<polyline points="300,695 328,695" fill="none" stroke="#1f6fd6" stroke-width="4" stroke-linejoin="round" />
+<text x="336" y="700" text-anchor="start" font-size="14" fill="#1c2430" font-weight="400">DShot ล้อ A</text>
+<polyline points="450,695 478,695" fill="none" stroke="#1a8f4c" stroke-width="4" stroke-linejoin="round" />
+<text x="486" y="700" text-anchor="start" font-size="14" fill="#1c2430" font-weight="400">DShot ล้อ B</text>
+<polyline points="600,695 628,695" fill="none" stroke="#d97706" stroke-width="4" stroke-linejoin="round" />
+<text x="636" y="700" text-anchor="start" font-size="14" fill="#1c2430" font-weight="400">สั่ง solenoid</text>
+<polyline points="750,695 778,695" fill="none" stroke="#6b7480" stroke-width="4" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<text x="786" y="700" text-anchor="start" font-size="14" fill="#1c2430" font-weight="400">ยังไม่มีในแบบ: diode</text>
+<text x="60" y="728" text-anchor="start" font-size="13" fill="#1c2430" font-weight="400">จุดกลม = ต่อถึงกัน เส้นที่ตัดกันโดยไม่มีจุด = ไม่ต่อกัน · ห้ามต่อ 24 V เข้า XIAO · เสียบ USB ก่อนเปิดไฟ 24 V</text>
+<text x="500" y="32" text-anchor="middle" font-size="18" fill="#1c2430" font-weight="700">การต่อสายแท่นเทส (rig_fw)</text>
+</svg>

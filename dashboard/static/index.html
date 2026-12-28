@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Office Dashboard · ยาดม</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Office Dashboard</h1>
+  <nav></nav>
+  <span id="shooter-badge" class="badge">เครื่องยิง: …</span>
+</header>
+<main>
+  <section class="card" id="mapwrap">
+    <svg class="map" id="map"></svg>
+    <div class="tray" id="tray"></div>
+  </section>
+  <aside>
+    <div class="card" id="track-card">
+      <h2>เล็งตาม</h2>
+      <p class="muted" id="track-help">เลือกปุ่มบนแผนผัง แล้วกด "เริ่มเล็งตาม": เครื่องยิงจะหันตามปุ่มทุกครั้งที่ลากหรือพิมพ์ตำแหน่ง ไม่ต้องกดปุ่มจริง</p>
+      <div class="row">
+        <button class="primary" id="b-track">เริ่มเล็งตาม</button>
+        <button id="b-track-fire" disabled>ยิง</button>
+      </div>
+      <div class="muted" id="track-msg" style="margin-top:6px"></div>
+      <label class="check"><input type="checkbox" id="f-press-point"> กดปุ่มจริงแล้วเครื่องหันไปหาโต๊ะนั้น (ไม่ยิง)</label>
+    </div>
+    <div class="card" id="panel" style="margin-top:14px">
+      <h2>ปุ่ม</h2>
+      <p class="muted" id="panel-empty">คลิกปุ่มบนแผนผังเพื่อดูและแก้ไข</p>
+      <div id="panel-body" hidden>
+        <label>ชื่อ <input type="text" id="f-name" maxlength="40"></label>
+        <div class="muted" id="f-mac"></div>
+        <div class="row">
+          <label>x (ม.) <input type="number" step="0.05" id="f-x"></label>
+          <label>y (ม.) <input type="number" step="0.05" id="f-y"></label>
+        </div>
+        <label>ความสูงโต๊ะจากพื้น (ม.) <input type="number" step="0.01" id="f-h"></label>
+        <div class="row" style="margin-top:8px">
+          <button class="primary" id="b-save">บันทึก</button>
+          <button id="b-fire">ยิงทดสอบ</button>
+        </div>
+        <div class="muted" id="f-msg" style="margin-top:6px"></div>
+        <h2 style="margin-top:12px">ประวัติปุ่มนี้</h2>
+        <ul class="log" id="f-log"></ul>
+        <button class="danger" id="b-del" style="margin-top:10px">ลบปุ่มนี้</button>
+      </div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h2>เพิ่มปุ่ม</h2>
+      <button id="b-pair">เปิดรับปุ่มใหม่</button>
+      <div class="muted" id="pair-msg" style="margin-top:6px"></div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h2>กดล่าสุด</h2>
+      <ul class="log" id="log"></ul>
+    </div>
+  </aside>
+</main>
+<script src="/map.js"></script>
+<script src="/yadom.js"></script>
+</body>
+</html>

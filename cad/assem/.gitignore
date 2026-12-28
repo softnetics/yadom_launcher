@@ -1,0 +1,3 @@
+# models stay on this PC; history.json and addons.json are kept in git
+*.glb
+*.tmp

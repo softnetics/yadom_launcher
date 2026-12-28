@@ -1,0 +1,746 @@
+{
+ "title": "ลำดับการประกอบ",
+ "frame": "deck",
+ "variants": {
+  "skew": "20",
+  "stand": "15"
+ },
+ "skip": [
+  "round"
+ ],
+ "steps": [
+  {
+   "title": "ฝัง insert ทุกตัว",
+   "how": "M3×6×5: saddle ข้างละ 4, แท่นรอง solenoid 8, ขาตั้งข้างละ 2, carrier ข้างละ 2, rail 2 · M3×3×4: hub ข้างละ 3 · เสร็จแล้วล้างรู dowel ด้วยดอก Ø4 mm",
+   "warn": "ลองกับ insert coupon ก่อนฝังชิ้นจริง",
+   "tools": "หัวแร้งสำหรับฝัง insert, ดอกสว่าน Ø4 mm",
+   "view": [
+    40,
+    20
+   ],
+   "alone": true,
+   "show": [
+    "rail",
+    "sol_cradle",
+    "stand*-58",
+    "stand*+58",
+    "saddleA",
+    "carrierA",
+    "hubA",
+    "saddleB",
+    "carrierB",
+    "hubB"
+   ],
+   "add": [
+    {
+     "parts": [
+      "*.M3x6x5.*"
+     ],
+     "from": 25
+    },
+    {
+     "parts": [
+      "*.M3x3x4.*"
+     ],
+     "from": 20
+    }
+   ],
+   "spread": [
+    {
+     "parts": [
+      "rail",
+      "*.M3x6x5.rail.*"
+     ],
+     "by": [
+      0,
+      0,
+      40
+     ]
+    },
+    {
+     "parts": [
+      "sol_cradle",
+      "*.M3x6x5.sol_cradle.*"
+     ],
+     "by": [
+      -40,
+      0,
+      0
+     ]
+    },
+    {
+     "parts": [
+      "stand*-58",
+      "*.M3x6x5.stand-58.*"
+     ],
+     "by": [
+      0,
+      -75,
+      0
+     ]
+    },
+    {
+     "parts": [
+      "stand*+58",
+      "*.M3x6x5.stand+58.*"
+     ],
+     "by": [
+      0,
+      75,
+      0
+     ]
+    },
+    {
+     "parts": [
+      "saddleA",
+      "*.M3x6x5.saddleA.*"
+     ],
+     "by": [
+      0,
+      40,
+      0
+     ]
+    },
+    {
+     "parts": [
+      "carrierA",
+      "*.M3x6x5.carrierA.*"
+     ],
+     "by": [
+      0,
+      40,
+      60
+     ]
+    },
+    {
+     "parts": [
+      "hubA",
+      "*.M3x3x4.hubA.*"
+     ],
+     "by": [
+      0,
+      40,
+      110
+     ]
+    },
+    {
+     "parts": [
+      "saddleB",
+      "*.M3x6x5.saddleB.*"
+     ],
+     "by": [
+      0,
+      -40,
+      0
+     ]
+    },
+    {
+     "parts": [
+      "carrierB",
+      "*.M3x6x5.carrierB.*"
+     ],
+     "by": [
+      0,
+      -40,
+      60
+     ]
+    },
+    {
+     "parts": [
+      "hubB",
+      "*.M3x3x4.hubB.*"
+     ],
+     "by": [
+      0,
+      -40,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ยึด saddle A และ B กับ deck จากใต้ deck",
+   "how": "วาง deck คว่ำแล้วขันสกรูข้างละ 4 ตัว",
+   "warn": "ทำก่อนใส่ขาตั้ง เพราะขาตั้งบังหกเหลี่ยม",
+   "tools": "หกเหลี่ยม 2.5 mm",
+   "view": [
+    35,
+    -35
+   ],
+   "add": [
+    {
+     "parts": [
+      "deck"
+     ]
+    },
+    {
+     "parts": [
+      "saddleA",
+      "saddleB"
+     ],
+     "from": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "parts": [
+      "*.M3x6x5.saddle*.*"
+     ],
+     "carried": true
+    },
+    {
+     "parts": [
+      "saddle_foot.M3x8.*"
+     ],
+     "from": 40
+    }
+   ]
+  },
+  {
+   "title": "ยึด breech rail จากใต้ deck",
+   "how": "ขันสกรู 2 ตัว",
+   "warn": "ทำก่อนใส่ขาตั้ง",
+   "tools": "หกเหลี่ยม 2.5 mm",
+   "view": [
+    35,
+    -35
+   ],
+   "add": [
+    {
+     "parts": [
+      "rail"
+     ],
+     "from": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "parts": [
+      "*.M3x6x5.rail.*"
+     ],
+     "carried": true
+    },
+    {
+     "parts": [
+      "rail.M3x8.*"
+     ],
+     "from": 40
+    }
+   ]
+  },
+  {
+   "title": "ยึดแท่นรอง solenoid จากใต้ deck",
+   "how": "ขันสกรู 4 ตัว",
+   "warn": "ทำก่อนใส่ขาตั้ง",
+   "tools": "หกเหลี่ยม 2.5 mm",
+   "view": [
+    145,
+    -35
+   ],
+   "add": [
+    {
+     "parts": [
+      "sol_cradle"
+     ],
+     "from": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "parts": [
+      "*.M3x6x5.sol_cradle.*"
+     ],
+     "carried": true
+    },
+    {
+     "parts": [
+      "cradle_foot.M3x8.*"
+     ],
+     "from": 40
+    }
+   ]
+  },
+  {
+   "title": "หงาย deck แล้วยึดขาตั้งซ้ายและขวา",
+   "how": "ขันจากด้านบน ข้างละ 2 ตัว",
+   "warn": "ปีกสำหรับ C-clamp อยู่ด้านหน้าและหันออกนอก",
+   "tools": "หกเหลี่ยม 2.5 mm",
+   "view": "iso",
+   "add": [
+    {
+     "parts": [
+      "stand*-58",
+      "stand*+58"
+     ],
+     "from": [
+      0,
+      0,
+      -60
+     ]
+    },
+    {
+     "parts": [
+      "*.M3x6x5.stand-58.*",
+      "*.M3x6x5.stand+58.*"
+     ],
+     "carried": true
+    },
+    {
+     "parts": [
+      "stand.M3x8.*"
+     ],
+     "from": 40
+    }
+   ]
+  },
+  {
+   "title": "วาง solenoid แล้วปิดแผ่นรัด",
+   "how": "ด้านนัตหันหายาดม ด้านสปริงไปหลัง ด้านที่สายออกหันขึ้น · สายลอดช่องแผ่นรัดแล้วพาดไปหลัง · ขันสกรู 4 ตัวจากด้านบน",
+   "tools": "หกเหลี่ยม 2.5 mm",
+   "view": [
+    145,
+    32
+   ],
+   "add": [
+    {
+     "parts": [
+      "solenoid",
+      "sol_leads",
+      "plunger"
+     ],
+     "from": [
+      0,
+      0,
+      70
+     ]
+    },
+    {
+     "parts": [
+      "sol_strap"
+     ],
+     "from": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "parts": [
+      "strap.M3x10.*"
+     ],
+     "from": 35
+    }
+   ]
+  },
+  {
+   "title": "นอกแท่น: ยึดมอเตอร์กับ carrier ทั้ง 2 ข้าง",
+   "how": "ขันจากใต้ carrier ข้างละ 4 ตัว",
+   "warn": "ใช้ M3×8 เท่านั้น สกรูยาวกว่า 8 mm จะลึกเกินไปในมอเตอร์",
+   "tools": "หกเหลี่ยม 2.5 mm",
+   "view": [
+    35,
+    -30
+   ],
+   "alone": true,
+   "add": [
+    {
+     "parts": [
+      "carrierA",
+      "carrierB"
+     ]
+    },
+    {
+     "parts": [
+      "*.M3x6x5.carrier*.*"
+     ],
+     "carried": true
+    },
+    {
+     "parts": [
+      "motorA",
+      "motorB"
+     ],
+     "from": [
+      0,
+      0,
+      50
+     ]
+    },
+    {
+     "parts": [
+      "motor.M3x8.*"
+     ],
+     "from": 35
+    }
+   ],
+   "spread": [
+    {
+     "parts": [
+      "carrierA",
+      "motorA",
+      "hubA",
+      "tyreA",
+      "capA",
+      "*.M3x6x5.carrierA.*",
+      "motor.M3x8.carrierA.*",
+      "hub_on_motor.*.hubA.*",
+      "hub_cap.M3x6.capA.*",
+      "hub_cap.M3x3x4.hubA.*"
+     ],
+     "by": [
+      0,
+      35,
+      0
+     ]
+    },
+    {
+     "parts": [
+      "carrierB",
+      "motorB",
+      "hubB",
+      "tyreB",
+      "capB",
+      "*.M3x6x5.carrierB.*",
+      "motor.M3x8.carrierB.*",
+      "hub_on_motor.*.hubB.*",
+      "hub_cap.M3x6.capB.*",
+      "hub_cap.M3x3x4.hubB.*"
+     ],
+     "by": [
+      0,
+      -35,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "title": "นอกแท่น: ใส่ hub กับยาง แล้วปิดฝาล้อ",
+   "how": "สวมยางบน hub · วาง hub บนแกนมอเตอร์ ใส่แหวนแล้วขันนัต M5 · ปิดฝาล้อด้วยสกรูข้างละ 3 ตัว",
+   "warn": "ยาง DL = ล้อ A (ซ้าย), DR = ล้อ B (ขวา) ด้านที่มีร่อง key หันขึ้น",
+   "tools": "ประแจ 8 mm (นัต M5), หกเหลี่ยม 2.5 mm",
+   "view": [
+    35,
+    30
+   ],
+   "alone": true,
+   "show": [
+    "carrierA",
+    "carrierB",
+    "motorA",
+    "motorB",
+    "*.M3x6x5.carrier*.*",
+    "motor.M3x8.*"
+   ],
+   "add": [
+    {
+     "parts": [
+      "hub_cap.M3x3x4.*"
+     ],
+     "carried": true,
+     "from": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "parts": [
+      "hubA",
+      "hubB",
+      "tyreA",
+      "tyreB"
+     ],
+     "from": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "parts": [
+      "hub_on_motor.*"
+     ],
+     "from": 40
+    },
+    {
+     "parts": [
+      "capA",
+      "capB"
+     ],
+     "from": [
+      0,
+      0,
+      40
+     ]
+    },
+    {
+     "parts": [
+      "hub_cap.M3x6.*"
+     ],
+     "from": 30
+    }
+   ],
+   "spread": [
+    {
+     "parts": [
+      "carrierA",
+      "motorA",
+      "hubA",
+      "tyreA",
+      "capA",
+      "*.M3x6x5.carrierA.*",
+      "motor.M3x8.carrierA.*",
+      "hub_on_motor.*.hubA.*",
+      "hub_cap.M3x6.capA.*",
+      "hub_cap.M3x3x4.hubA.*"
+     ],
+     "by": [
+      0,
+      35,
+      0
+     ]
+    },
+    {
+     "parts": [
+      "carrierB",
+      "motorB",
+      "hubB",
+      "tyreB",
+      "capB",
+      "*.M3x6x5.carrierB.*",
+      "motor.M3x8.carrierB.*",
+      "hub_on_motor.*.hubB.*",
+      "hub_cap.M3x6.capB.*",
+      "hub_cap.M3x3x4.hubB.*"
+     ],
+     "by": [
+      0,
+      -35,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "title": "นอกแท่น: ใส่สกรูล็อก skew ตัวในเข้า carrier",
+   "how": "ข้างละ 2 ตัว ใส่จากด้านนอก แค่เสียบไว้ ยังไม่ต้องขัน",
+   "warn": "ต้องใส่ก่อนวางลง saddle ใส่ทีหลังไม่ได้",
+   "tools": "",
+   "view": [
+    60,
+    10
+   ],
+   "alone": true,
+   "show": [
+    "carrierA",
+    "motorA",
+    "hubA",
+    "tyreA",
+    "capA",
+    "*.M3x6x5.carrierA.*",
+    "motor.M3x8.carrierA.*",
+    "hub_on_motor.*.hubA.*",
+    "hub_cap.M3x6.capA.*",
+    "hub_cap.M3x3x4.hubA.*",
+    "carrierB",
+    "motorB",
+    "hubB",
+    "tyreB",
+    "capB",
+    "*.M3x6x5.carrierB.*",
+    "motor.M3x8.carrierB.*",
+    "hub_on_motor.*.hubB.*",
+    "hub_cap.M3x6.capB.*",
+    "hub_cap.M3x3x4.hubB.*"
+   ],
+   "add": [
+    {
+     "parts": [
+      "clamp_inner.M3x10.carrier*.*"
+     ],
+     "from": 40
+    }
+   ],
+   "spread": [
+    {
+     "parts": [
+      "carrierA",
+      "motorA",
+      "hubA",
+      "tyreA",
+      "capA",
+      "*.M3x6x5.carrierA.*",
+      "motor.M3x8.carrierA.*",
+      "hub_on_motor.*.hubA.*",
+      "hub_cap.M3x6.capA.*",
+      "hub_cap.M3x3x4.hubA.*",
+      "clamp_inner.M3x10.carrierA.*"
+     ],
+     "by": [
+      0,
+      35,
+      0
+     ]
+    },
+    {
+     "parts": [
+      "carrierB",
+      "motorB",
+      "hubB",
+      "tyreB",
+      "capB",
+      "*.M3x6x5.carrierB.*",
+      "motor.M3x8.carrierB.*",
+      "hub_on_motor.*.hubB.*",
+      "hub_cap.M3x6.capB.*",
+      "hub_cap.M3x3x4.hubB.*",
+      "clamp_inner.M3x10.carrierB.*"
+     ],
+     "by": [
+      0,
+      -35,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "title": "วางชุดล้อ A (ซ้าย) ลง saddle แล้วล็อก skew 20°",
+   "how": "1) ใส่นัต M3 2 ตัวในร่องของ cheek ใน  2) วางชุดล้อลงตรงๆ จากด้านบน  3) หมุนชุดล้อจนรู 20° ตรงกัน (รูที่ dowel เสียบอยู่ในภาพ) แล้วเสียบ dowel จากด้านนอก  4) ขันสกรูตัวใน 2 ตัวผ่านช่องที่ cheek นอก  5) ขันสกรูตัวนอก 2 ตัวพร้อมแหวน",
+   "warn": "ดึงสกรูตัวในถอยไว้ก่อนวาง ไม่ให้ปลายโผล่ชน cheek",
+   "tools": "หกเหลี่ยม 2.5 mm ก้านยาวถึงประมาณ 60 mm",
+   "view": [
+    50,
+    28
+   ],
+   "add": [
+    {
+     "parts": [
+      "clamp_inner.M3_nut.saddleA.*"
+     ],
+     "from": -14
+    },
+    {
+     "parts": [
+      "carrierA",
+      "motorA",
+      "hubA",
+      "tyreA",
+      "capA",
+      "*.M3x6x5.carrierA.*",
+      "motor.M3x8.carrierA.*",
+      "hub_on_motor.*.hubA.*",
+      "hub_cap.M3x6.capA.*",
+      "hub_cap.M3x3x4.hubA.*",
+      "clamp_inner.M3x10.carrierA.*"
+     ],
+     "carried": true,
+     "from": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "parts": [
+      "pinA*"
+     ],
+     "from": [
+      0,
+      60,
+      0
+     ]
+    },
+    {
+     "parts": [
+      "clamp_outer.M3x10.saddleA.*",
+      "clamp_outer.M3_washer.saddleA.*"
+     ],
+     "from": 30
+    }
+   ]
+  },
+  {
+   "title": "วางชุดล้อ B (ขวา) ลง saddle แล้วล็อก skew 20°",
+   "how": "1) ใส่นัต M3 2 ตัวในร่องของ cheek ใน  2) วางชุดล้อลงตรงๆ จากด้านบน  3) หมุนชุดล้อจนรู 20° ตรงกัน (รูที่ dowel เสียบอยู่ในภาพ) แล้วเสียบ dowel จากด้านนอก  4) ขันสกรูตัวใน 2 ตัวผ่านช่องที่ cheek นอก  5) ขันสกรูตัวนอก 2 ตัวพร้อมแหวน",
+   "warn": "ดึงสกรูตัวในถอยไว้ก่อนวาง ไม่ให้ปลายโผล่ชน cheek · ใส่นัตของล้อ B ก่อนวาง เพราะช่องระหว่าง cheek ในกว้าง 16.1 mm",
+   "tools": "หกเหลี่ยม 2.5 mm ก้านยาวถึงประมาณ 60 mm",
+   "view": [
+    -50,
+    28
+   ],
+   "add": [
+    {
+     "parts": [
+      "clamp_inner.M3_nut.saddleB.*"
+     ],
+     "from": -14
+    },
+    {
+     "parts": [
+      "carrierB",
+      "motorB",
+      "hubB",
+      "tyreB",
+      "capB",
+      "*.M3x6x5.carrierB.*",
+      "motor.M3x8.carrierB.*",
+      "hub_on_motor.*.hubB.*",
+      "hub_cap.M3x6.capB.*",
+      "hub_cap.M3x3x4.hubB.*",
+      "clamp_inner.M3x10.carrierB.*"
+     ],
+     "carried": true,
+     "from": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "parts": [
+      "pinB*"
+     ],
+     "from": [
+      0,
+      -60,
+      0
+     ]
+    },
+    {
+     "parts": [
+      "clamp_outer.M3x10.saddleB.*",
+      "clamp_outer.M3_washer.saddleB.*"
+     ],
+     "from": 30
+    }
+   ]
+  },
+  {
+   "title": "เช็กช่องระหว่างล้อ",
+   "how": "สอดก้านดอกสว่าน Ø13.5 mm ระหว่างล้อ (ช่องตามแบบ 13.52 mm) แล้วหมุนล้อทั้งสองด้วยมือ",
+   "warn": "ล้อต้องไม่เสียดชิ้นอื่น",
+   "tools": "ดอกสว่าน Ø13.5 mm",
+   "view": [
+    0,
+    52
+   ],
+   "add": []
+  },
+  {
+   "title": "หนีบแท่นกับโต๊ะ",
+   "how": "วางด้านหน้าของแท่นชิดขอบโต๊ะ แล้วหนีบปีกขาตั้งทั้ง 2 ข้าง · ต่อสายตาม rig_fw/README.md",
+   "warn": "ต้องหนีบทั้ง 2 ข้าง แรงถีบยกด้านหน้าของแท่น",
+   "tools": "C-clamp 2 ตัว",
+   "view": "iso",
+   "add": []
+  }
+ ]
+}

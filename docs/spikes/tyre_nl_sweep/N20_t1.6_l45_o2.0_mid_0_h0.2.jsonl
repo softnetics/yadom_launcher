@@ -1,0 +1,27 @@
+{"tyre": "N20_t1.6_l45_o2.0", "N": 20, "ts": 1.6, "lean": 45.0, "t_out": 2.0, "offset": "mid", "fric": 0.0, "h": 0.2, "n_el": 12805, "n_dof": 28830, "E": 26.0, "nu": 0.45, "mu_f": 0.5}
+{"d": 0.1, "f_per_mm": 0.4028, "contact_nodes": 7, "e_max": 0.0129, "e_min": -0.0187, "self_touch": false, "s": 20.8}
+{"d": 0.2, "f_per_mm": 0.8509, "contact_nodes": 11, "e_max": 0.0272, "e_min": -0.0386, "self_touch": false, "s": 42.1}
+{"d": 0.3, "f_per_mm": 1.3721, "contact_nodes": 17, "e_max": 0.043, "e_min": -0.06, "self_touch": false, "s": 63.9}
+{"d": 0.4, "f_per_mm": 1.9912, "contact_nodes": 22, "e_max": 0.0602, "e_min": -0.0828, "self_touch": false, "s": 83.0}
+{"d": 0.5, "f_per_mm": 2.6885, "contact_nodes": 25, "e_max": 0.0779, "e_min": -0.1057, "self_touch": false, "s": 105.8}
+{"d": 0.6, "f_per_mm": 3.4311, "contact_nodes": 28, "e_max": 0.0953, "e_min": -0.1276, "self_touch": false, "s": 126.3}
+{"d": 0.7, "f_per_mm": 4.195, "contact_nodes": 30, "e_max": 0.1122, "e_min": -0.1483, "self_touch": false, "s": 144.0}
+{"d": 0.8, "f_per_mm": 4.9538, "contact_nodes": 32, "e_max": 0.1349, "e_min": -0.1676, "self_touch": false, "s": 162.1}
+{"d": 0.9, "f_per_mm": 5.691, "contact_nodes": 34, "e_max": 0.1621, "e_min": -0.1943, "self_touch": false, "s": 180.8}
+{"d": 1.0, "f_per_mm": 6.3945, "contact_nodes": 35, "e_max": 0.1902, "e_min": -0.2223, "self_touch": false, "s": 202.8}
+{"d": 1.1, "f_per_mm": 7.0512, "contact_nodes": 37, "e_max": 0.2185, "e_min": -0.2495, "self_touch": false, "s": 219.7}
+{"d": 1.2, "f_per_mm": 7.6583, "contact_nodes": 38, "e_max": 0.2467, "e_min": -0.2757, "self_touch": false, "s": 238.4}
+{"d": 1.3, "f_per_mm": 8.2112, "contact_nodes": 39, "e_max": 0.2743, "e_min": -0.3007, "self_touch": false, "s": 265.0}
+{"d": 1.4, "f_per_mm": 8.7086, "contact_nodes": 40, "e_max": 0.3008, "e_min": -0.3245, "self_touch": false, "s": 289.7}
+{"d": 1.5, "f_per_mm": 9.1528, "contact_nodes": 43, "e_max": 0.3258, "e_min": -0.347, "self_touch": false, "s": 312.4}
+{"d": 1.6, "f_per_mm": 9.5538, "contact_nodes": 46, "e_max": 0.3489, "e_min": -0.3682, "self_touch": false, "s": 336.9}
+{"d": 1.7, "f_per_mm": 9.9179, "contact_nodes": 48, "e_max": 0.37, "e_min": -0.388, "self_touch": true, "s": 357.7}
+{"d": 1.8, "f_per_mm": 10.25, "contact_nodes": 48, "e_max": 0.389, "e_min": -0.4065, "self_touch": true, "s": 376.8}
+{"d": 1.9, "f_per_mm": 10.5475, "contact_nodes": 50, "e_max": 0.4062, "e_min": -0.4238, "self_touch": true, "s": 392.2}
+{"d": 2.0, "f_per_mm": 10.8185, "contact_nodes": 52, "e_max": 0.4216, "e_min": -0.4398, "self_touch": true, "s": 409.5}
+{"d": 2.1, "f_per_mm": 11.0666, "contact_nodes": 50, "e_max": 0.4368, "e_min": -0.4547, "self_touch": true, "s": 426.6}
+{"d": 2.2, "f_per_mm": 11.2998, "contact_nodes": 52, "e_max": 0.4626, "e_min": -0.4684, "self_touch": true, "s": 445.5}
+{"d": 2.3, "f_per_mm": 11.5432, "contact_nodes": 55, "e_max": 0.4868, "e_min": -0.4809, "self_touch": true, "s": 461.4}
+{"d": 2.4, "f_per_mm": 11.822, "contact_nodes": 57, "e_max": 0.509, "e_min": -0.4922, "self_touch": true, "s": 475.8}
+{"d": 2.5, "f_per_mm": 12.1418, "contact_nodes": 58, "e_max": 0.5291, "e_min": -0.5025, "self_touch": true, "s": 491.6}
+{"done": true, "d_reached": 2.5, "first_self_touch": 1.7000000000000004, "stopped_small_step": false}

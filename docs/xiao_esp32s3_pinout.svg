@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1010" width="1200" height="1010" role="img" aria-labelledby="t d">
+<title id="t">Seeed Studio XIAO ESP32-S3 pinout</title>
+<desc id="d">Front and back pad map of the XIAO ESP32-S3: pad name, GPIO, ADC channel, default peripheral and RTC capability.</desc>
+<style>
+.h1{font:700 30px "IBM Plex Sans Thai","Segoe UI","Leelawadee UI",sans-serif;fill:#17242B}
+.h2{font:600 19px "IBM Plex Sans Thai","Segoe UI","Leelawadee UI",sans-serif;fill:#17242B}
+.sub{font:400 14.5px "IBM Plex Sans Thai","Segoe UI","Leelawadee UI",sans-serif;fill:#566770}
+.note{font:400 13.5px "IBM Plex Sans Thai","Segoe UI","Leelawadee UI",sans-serif;fill:#17242B}
+.noteb{font:600 13.5px "IBM Plex Sans Thai","Segoe UI","Leelawadee UI",sans-serif;fill:#17242B}
+.head{font:600 11.5px "IBM Plex Sans Thai","Segoe UI","Leelawadee UI",sans-serif;fill:#566770;letter-spacing:.06em}
+.chip{font:600 12.5px "IBM Plex Mono",Consolas,"Cascadia Mono",monospace}
+.silks{font:500 9.5px "IBM Plex Mono",Consolas,"Cascadia Mono",monospace;fill:#F2F4F2}
+.src{font:400 11.5px "IBM Plex Mono",Consolas,"Cascadia Mono",monospace;fill:#566770}
+</style>
+<rect width="1200" height="1010" fill="#F4F6F5"/>
+<text x="40" y="52" class="h1" text-anchor="start">Seeed Studio XIAO ESP32-S3</text>
+<text x="40" y="78" class="sub" text-anchor="start">แผนผังขาของบอร์ดรุ่นไม่มีกล้อง · บอร์ดวาดตามสเกล 17.8 × 21 มม. ระยะขา 2.54 มม. · T = capacitive touch</text>
+<rect x="40.0" y="94" width="54" height="24" rx="4" fill="#2E7D4F"/>
+<text x="67.0" y="110.5" class="chip" text-anchor="middle" fill="#FFFFFF">Pad</text>
+<rect x="100.0" y="94" width="58" height="24" rx="4" fill="#24343D"/>
+<text x="129.0" y="110.5" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO</text>
+<rect x="164.0" y="94" width="50" height="24" rx="4" fill="#F2A93B"/>
+<text x="189.0" y="110.5" class="chip" text-anchor="middle" fill="#17242B">ADC</text>
+<rect x="220.0" y="94" width="48" height="24" rx="4" fill="#2B7DBE"/>
+<text x="244.0" y="110.5" class="chip" text-anchor="middle" fill="#FFFFFF">I2C</text>
+<rect x="274.0" y="94" width="48" height="24" rx="4" fill="#7A4DB3"/>
+<text x="298.0" y="110.5" class="chip" text-anchor="middle" fill="#FFFFFF">SPI</text>
+<rect x="328.0" y="94" width="58" height="24" rx="4" fill="#0F8279"/>
+<text x="357.0" y="110.5" class="chip" text-anchor="middle" fill="#FFFFFF">UART</text>
+<rect x="392.0" y="94" width="62" height="24" rx="4" fill="#C5362F"/>
+<text x="423.0" y="110.5" class="chip" text-anchor="middle" fill="#FFFFFF">Power</text>
+<rect x="460.0" y="94" width="50" height="24" rx="4" fill="#0E1214"/>
+<text x="485.0" y="110.5" class="chip" text-anchor="middle" fill="#FFFFFF">GND</text>
+<rect x="516.0" y="94" width="70" height="24" rx="4" fill="#6B808C"/>
+<text x="551.0" y="110.5" class="chip" text-anchor="middle" fill="#FFFFFF">System</text>
+<rect x="592.0" y="94" width="48" height="24" rx="4" fill="#E2E8E8"/>
+<text x="616.0" y="110.5" class="chip" text-anchor="middle" fill="#566770">RTC</text>
+<text x="40" y="148" class="h2" text-anchor="start">ด้านหน้า</text>
+<text x="124" y="148" class="sub" text-anchor="start">หันช่อง USB-C ขึ้น</text>
+<text x="404" y="166" class="head" text-anchor="middle">PAD</text>
+<text x="320" y="166" class="head" text-anchor="middle">GPIO</text>
+<text x="254" y="166" class="head" text-anchor="middle">ADC</text>
+<text x="180" y="166" class="head" text-anchor="middle">PERIPHERAL</text>
+<text x="107" y="166" class="head" text-anchor="middle">RTC</text>
+<text x="796" y="166" class="head" text-anchor="middle">PAD</text>
+<text x="880" y="166" class="head" text-anchor="middle">GPIO</text>
+<text x="946" y="166" class="head" text-anchor="middle">ADC</text>
+<text x="1020" y="166" class="head" text-anchor="middle">PERIPHERAL</text>
+<text x="1093" y="166" class="head" text-anchor="middle">RTC</text>
+<rect x="484.3" y="225" width="231.4" height="273" rx="20" fill="#1C2124"/>
+<rect x="540.2" y="205.5" width="119.6" height="96.2" rx="5" fill="#B9C1C4"/>
+<rect x="561" y="232.8" width="78" height="28.6" rx="7" fill="#24343D"/>
+<circle cx="500.94" cy="262.44" r="9.5" fill="#D9AE4F"/><circle cx="500.94" cy="262.44" r="4.5" fill="#1C2124"/>
+<circle cx="699.06" cy="262.44" r="9.5" fill="#D9AE4F"/><circle cx="699.06" cy="262.44" r="4.5" fill="#1C2124"/>
+<circle cx="500.94" cy="295.46" r="9.5" fill="#D9AE4F"/><circle cx="500.94" cy="295.46" r="4.5" fill="#1C2124"/>
+<circle cx="699.06" cy="295.46" r="9.5" fill="#D9AE4F"/><circle cx="699.06" cy="295.46" r="4.5" fill="#1C2124"/>
+<circle cx="500.94" cy="328.48" r="9.5" fill="#D9AE4F"/><circle cx="500.94" cy="328.48" r="4.5" fill="#1C2124"/>
+<circle cx="699.06" cy="328.48" r="9.5" fill="#D9AE4F"/><circle cx="699.06" cy="328.48" r="4.5" fill="#1C2124"/>
+<circle cx="500.94" cy="361.5" r="9.5" fill="#D9AE4F"/><circle cx="500.94" cy="361.5" r="4.5" fill="#1C2124"/>
+<circle cx="699.06" cy="361.5" r="9.5" fill="#D9AE4F"/><circle cx="699.06" cy="361.5" r="4.5" fill="#1C2124"/>
+<circle cx="500.94" cy="394.52" r="9.5" fill="#D9AE4F"/><circle cx="500.94" cy="394.52" r="4.5" fill="#1C2124"/>
+<circle cx="699.06" cy="394.52" r="9.5" fill="#D9AE4F"/><circle cx="699.06" cy="394.52" r="4.5" fill="#1C2124"/>
+<circle cx="500.94" cy="427.54" r="9.5" fill="#D9AE4F"/><circle cx="500.94" cy="427.54" r="4.5" fill="#1C2124"/>
+<circle cx="699.06" cy="427.54" r="9.5" fill="#D9AE4F"/><circle cx="699.06" cy="427.54" r="4.5" fill="#1C2124"/>
+<circle cx="500.94" cy="460.56" r="9.5" fill="#D9AE4F"/><circle cx="500.94" cy="460.56" r="4.5" fill="#1C2124"/>
+<circle cx="699.06" cy="460.56" r="9.5" fill="#D9AE4F"/><circle cx="699.06" cy="460.56" r="4.5" fill="#1C2124"/>
+<rect x="559.7" y="322.5" width="80.60000000000001" height="123.5" rx="4" fill="#B9C1C4"/>
+<text x="600" y="386.20000000000005" class="chip" text-anchor="middle" fill="#17242B">ESP32-S3</text>
+<rect x="508.4" y="231" width="22" height="22" rx="3" fill="#B9C1C4"/><circle cx="519.4" cy="242" r="7" fill="#24343D"/>
+<text x="519.4" y="245.5" class="silks" text-anchor="middle">R</text>
+<rect x="669.6" y="231" width="22" height="22" rx="3" fill="#B9C1C4"/><circle cx="680.6" cy="242" r="7" fill="#24343D"/>
+<text x="680.6" y="245.5" class="silks" text-anchor="middle">B</text>
+<rect x="545.6" y="304.3" width="10" height="6" rx="1" fill="#E4593B"/>
+<rect x="644.4" y="304.3" width="10" height="6" rx="1" fill="#E9C43A"/>
+<circle cx="536.3" cy="466.8" r="11" fill="#D9AE4F"/><circle cx="536.3" cy="466.8" r="5" fill="#1C2124"/>
+<path d="M441.0 186L519.4 186L519.4 231" stroke="#566770" fill="none"/>
+<rect x="367.0" y="174" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="404" y="190.5" class="chip" text-anchor="middle" fill="#FFFFFF">RESET</text>
+<rect x="281.0" y="174" width="78" height="24" rx="4" fill="#6B808C"/>
+<text x="320" y="190.5" class="chip" text-anchor="middle" fill="#FFFFFF">CHIP_PU</text>
+<path d="M759.0 186L680.6 186L680.6 231" stroke="#566770" fill="none"/>
+<rect x="759.0" y="174" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="796" y="190.5" class="chip" text-anchor="middle" fill="#FFFFFF">BOOT</text>
+<rect x="841.0" y="174" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="880" y="190.5" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO0</text>
+<path d="M441.0 214L550.6 214L550.6 304.3" stroke="#566770" fill="none"/>
+<rect x="367.0" y="202" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="404" y="218.5" class="chip" text-anchor="middle" fill="#FFFFFF">CHG LED</text>
+<rect x="281.0" y="202" width="78" height="24" rx="4" fill="#6B808C"/>
+<text x="320" y="218.5" class="chip" text-anchor="middle" fill="#FFFFFF">NCHG</text>
+<path d="M759.0 214L649.4 214L649.4 304.3" stroke="#566770" fill="none"/>
+<rect x="759.0" y="202" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="796" y="218.5" class="chip" text-anchor="middle" fill="#FFFFFF">USER LED</text>
+<rect x="841.0" y="202" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="880" y="218.5" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO21</text>
+<path d="M500.94 262.44L441.0 262.44" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="367.0" y="250.44" width="74" height="24" rx="4" fill="#2E7D4F"/>
+<text x="404" y="266.94" class="chip" text-anchor="middle" fill="#FFFFFF">D0·T</text>
+<rect x="281.0" y="250.44" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="320" y="266.94" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO1</text>
+<rect x="233.0" y="250.44" width="42" height="24" rx="4" fill="#F2A93B"/>
+<text x="254" y="266.94" class="chip" text-anchor="middle" fill="#17242B">A0</text>
+<rect x="87.0" y="250.44" width="40" height="24" rx="4" fill="#E2E8E8"/>
+<text x="107" y="266.94" class="chip" text-anchor="middle" fill="#566770">RTC</text>
+<path d="M500.94 295.46L441.0 295.46" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="367.0" y="283.46" width="74" height="24" rx="4" fill="#2E7D4F"/>
+<text x="404" y="299.96" class="chip" text-anchor="middle" fill="#FFFFFF">D1·T</text>
+<rect x="281.0" y="283.46" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="320" y="299.96" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO2</text>
+<rect x="233.0" y="283.46" width="42" height="24" rx="4" fill="#F2A93B"/>
+<text x="254" y="299.96" class="chip" text-anchor="middle" fill="#17242B">A1</text>
+<rect x="87.0" y="283.46" width="40" height="24" rx="4" fill="#E2E8E8"/>
+<text x="107" y="299.96" class="chip" text-anchor="middle" fill="#566770">RTC</text>
+<path d="M500.94 328.48L441.0 328.48" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="367.0" y="316.48" width="74" height="24" rx="4" fill="#2E7D4F"/>
+<text x="404" y="332.98" class="chip" text-anchor="middle" fill="#FFFFFF">D2·T</text>
+<rect x="281.0" y="316.48" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="320" y="332.98" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO3</text>
+<rect x="233.0" y="316.48" width="42" height="24" rx="4" fill="#F2A93B"/>
+<text x="254" y="332.98" class="chip" text-anchor="middle" fill="#17242B">A2</text>
+<rect x="87.0" y="316.48" width="40" height="24" rx="4" fill="#E2E8E8"/>
+<text x="107" y="332.98" class="chip" text-anchor="middle" fill="#566770">RTC</text>
+<path d="M500.94 361.5L441.0 361.5" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="367.0" y="349.5" width="74" height="24" rx="4" fill="#2E7D4F"/>
+<text x="404" y="366.0" class="chip" text-anchor="middle" fill="#FFFFFF">D3·T</text>
+<rect x="281.0" y="349.5" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="320" y="366.0" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO4</text>
+<rect x="233.0" y="349.5" width="42" height="24" rx="4" fill="#F2A93B"/>
+<text x="254" y="366.0" class="chip" text-anchor="middle" fill="#17242B">A3</text>
+<rect x="87.0" y="349.5" width="40" height="24" rx="4" fill="#E2E8E8"/>
+<text x="107" y="366.0" class="chip" text-anchor="middle" fill="#566770">RTC</text>
+<path d="M500.94 394.52L441.0 394.52" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="367.0" y="382.52" width="74" height="24" rx="4" fill="#2E7D4F"/>
+<text x="404" y="399.02" class="chip" text-anchor="middle" fill="#FFFFFF">D4·T</text>
+<rect x="281.0" y="382.52" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="320" y="399.02" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO5</text>
+<rect x="233.0" y="382.52" width="42" height="24" rx="4" fill="#F2A93B"/>
+<text x="254" y="399.02" class="chip" text-anchor="middle" fill="#17242B">A4</text>
+<rect x="135.0" y="382.52" width="90" height="24" rx="4" fill="#2B7DBE"/>
+<text x="180" y="399.02" class="chip" text-anchor="middle" fill="#FFFFFF">I2C SDA</text>
+<rect x="87.0" y="382.52" width="40" height="24" rx="4" fill="#E2E8E8"/>
+<text x="107" y="399.02" class="chip" text-anchor="middle" fill="#566770">RTC</text>
+<path d="M500.94 427.54L441.0 427.54" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="367.0" y="415.54" width="74" height="24" rx="4" fill="#2E7D4F"/>
+<text x="404" y="432.04" class="chip" text-anchor="middle" fill="#FFFFFF">D5·T</text>
+<rect x="281.0" y="415.54" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="320" y="432.04" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO6</text>
+<rect x="233.0" y="415.54" width="42" height="24" rx="4" fill="#F2A93B"/>
+<text x="254" y="432.04" class="chip" text-anchor="middle" fill="#17242B">A5</text>
+<rect x="135.0" y="415.54" width="90" height="24" rx="4" fill="#2B7DBE"/>
+<text x="180" y="432.04" class="chip" text-anchor="middle" fill="#FFFFFF">I2C SCL</text>
+<rect x="87.0" y="415.54" width="40" height="24" rx="4" fill="#E2E8E8"/>
+<text x="107" y="432.04" class="chip" text-anchor="middle" fill="#566770">RTC</text>
+<path d="M500.94 460.56L441.0 460.56" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="367.0" y="448.56" width="74" height="24" rx="4" fill="#2E7D4F"/>
+<text x="404" y="465.06" class="chip" text-anchor="middle" fill="#FFFFFF">D6</text>
+<rect x="281.0" y="448.56" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="320" y="465.06" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO43</text>
+<rect x="135.0" y="448.56" width="90" height="24" rx="4" fill="#0F8279"/>
+<text x="180" y="465.06" class="chip" text-anchor="middle" fill="#FFFFFF">U0 TX</text>
+<path d="M699.06 262.44L759.0 262.44" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="759.0" y="250.44" width="74" height="24" rx="4" fill="#C5362F"/>
+<text x="796" y="266.94" class="chip" text-anchor="middle" fill="#FFFFFF">5V</text>
+<rect x="841.0" y="250.44" width="78" height="24" rx="4" fill="#C5362F"/>
+<text x="880" y="266.94" class="chip" text-anchor="middle" fill="#FFFFFF">VBUS</text>
+<path d="M699.06 295.46L759.0 295.46" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="759.0" y="283.46" width="74" height="24" rx="4" fill="#0E1214"/>
+<text x="796" y="299.96" class="chip" text-anchor="middle" fill="#FFFFFF">GND</text>
+<path d="M699.06 328.48L759.0 328.48" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="759.0" y="316.48" width="74" height="24" rx="4" fill="#C5362F"/>
+<text x="796" y="332.98" class="chip" text-anchor="middle" fill="#FFFFFF">3V3</text>
+<rect x="841.0" y="316.48" width="78" height="24" rx="4" fill="#C5362F"/>
+<text x="880" y="332.98" class="chip" text-anchor="middle" fill="#FFFFFF">3V3_OUT</text>
+<path d="M699.06 361.5L759.0 361.5" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="759.0" y="349.5" width="74" height="24" rx="4" fill="#2E7D4F"/>
+<text x="796" y="366.0" class="chip" text-anchor="middle" fill="#FFFFFF">D10·T</text>
+<rect x="841.0" y="349.5" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="880" y="366.0" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO9</text>
+<rect x="925.0" y="349.5" width="42" height="24" rx="4" fill="#F2A93B"/>
+<text x="946" y="366.0" class="chip" text-anchor="middle" fill="#17242B">A10</text>
+<rect x="975.0" y="349.5" width="90" height="24" rx="4" fill="#7A4DB3"/>
+<text x="1020" y="366.0" class="chip" text-anchor="middle" fill="#FFFFFF">SPI MOSI</text>
+<rect x="1073.0" y="349.5" width="40" height="24" rx="4" fill="#E2E8E8"/>
+<text x="1093" y="366.0" class="chip" text-anchor="middle" fill="#566770">RTC</text>
+<path d="M699.06 394.52L759.0 394.52" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="759.0" y="382.52" width="74" height="24" rx="4" fill="#2E7D4F"/>
+<text x="796" y="399.02" class="chip" text-anchor="middle" fill="#FFFFFF">D9·T</text>
+<rect x="841.0" y="382.52" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="880" y="399.02" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO8</text>
+<rect x="925.0" y="382.52" width="42" height="24" rx="4" fill="#F2A93B"/>
+<text x="946" y="399.02" class="chip" text-anchor="middle" fill="#17242B">A9</text>
+<rect x="975.0" y="382.52" width="90" height="24" rx="4" fill="#7A4DB3"/>
+<text x="1020" y="399.02" class="chip" text-anchor="middle" fill="#FFFFFF">SPI MISO</text>
+<rect x="1073.0" y="382.52" width="40" height="24" rx="4" fill="#E2E8E8"/>
+<text x="1093" y="399.02" class="chip" text-anchor="middle" fill="#566770">RTC</text>
+<path d="M699.06 427.54L759.0 427.54" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="759.0" y="415.54" width="74" height="24" rx="4" fill="#2E7D4F"/>
+<text x="796" y="432.04" class="chip" text-anchor="middle" fill="#FFFFFF">D8·T</text>
+<rect x="841.0" y="415.54" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="880" y="432.04" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO7</text>
+<rect x="925.0" y="415.54" width="42" height="24" rx="4" fill="#F2A93B"/>
+<text x="946" y="432.04" class="chip" text-anchor="middle" fill="#17242B">A8</text>
+<rect x="975.0" y="415.54" width="90" height="24" rx="4" fill="#7A4DB3"/>
+<text x="1020" y="432.04" class="chip" text-anchor="middle" fill="#FFFFFF">SPI SCK</text>
+<rect x="1073.0" y="415.54" width="40" height="24" rx="4" fill="#E2E8E8"/>
+<text x="1093" y="432.04" class="chip" text-anchor="middle" fill="#566770">RTC</text>
+<path d="M699.06 460.56L759.0 460.56" stroke="#566770" stroke-width="1" fill="none"/>
+<rect x="759.0" y="448.56" width="74" height="24" rx="4" fill="#2E7D4F"/>
+<text x="796" y="465.06" class="chip" text-anchor="middle" fill="#FFFFFF">D7</text>
+<rect x="841.0" y="448.56" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="880" y="465.06" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO44</text>
+<rect x="975.0" y="448.56" width="90" height="24" rx="4" fill="#0F8279"/>
+<text x="1020" y="465.06" class="chip" text-anchor="middle" fill="#FFFFFF">U0 RX</text>
+<path d="M441.0 493.58L536.3 493.58L536.3 477.8" stroke="#566770" fill="none"/>
+<rect x="367.0" y="481.58" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="404" y="498.08" class="chip" text-anchor="middle" fill="#FFFFFF">U.FL</text>
+<rect x="281.0" y="481.58" width="78" height="24" rx="4" fill="#6B808C"/>
+<text x="320" y="498.08" class="chip" text-anchor="middle" fill="#FFFFFF">LNA_IN</text>
+<path d="M40 524H1160" stroke="#C9D2D2"/>
+<text x="40" y="560" class="h2" text-anchor="start">ด้านหลัง</text>
+<text x="124" y="560" class="sub" text-anchor="start">มองจากใต้บอร์ด USB-C อยู่บน ซ้าย/ขวาจึงสลับกับด้านหน้า</text>
+<rect x="284.3" y="620" width="231.4" height="273" rx="20" fill="#1C2124"/>
+<rect x="340.2" y="600.5" width="119.6" height="39" rx="5" fill="#B9C1C4"/>
+<rect x="284.3" y="639.5" width="231.4" height="13" fill="#1C2124"/>
+<circle cx="300.94" cy="657.44" r="9.5" fill="#D9AE4F"/><circle cx="300.94" cy="657.44" r="4.5" fill="#1C2124"/>
+<circle cx="499.06" cy="657.44" r="9.5" fill="#D9AE4F"/><circle cx="499.06" cy="657.44" r="4.5" fill="#1C2124"/>
+<circle cx="300.94" cy="690.46" r="9.5" fill="#D9AE4F"/><circle cx="300.94" cy="690.46" r="4.5" fill="#1C2124"/>
+<circle cx="499.06" cy="690.46" r="9.5" fill="#D9AE4F"/><circle cx="499.06" cy="690.46" r="4.5" fill="#1C2124"/>
+<circle cx="300.94" cy="723.48" r="9.5" fill="#D9AE4F"/><circle cx="300.94" cy="723.48" r="4.5" fill="#1C2124"/>
+<circle cx="499.06" cy="723.48" r="9.5" fill="#D9AE4F"/><circle cx="499.06" cy="723.48" r="4.5" fill="#1C2124"/>
+<circle cx="300.94" cy="756.5" r="9.5" fill="#D9AE4F"/><circle cx="300.94" cy="756.5" r="4.5" fill="#1C2124"/>
+<circle cx="499.06" cy="756.5" r="9.5" fill="#D9AE4F"/><circle cx="499.06" cy="756.5" r="4.5" fill="#1C2124"/>
+<circle cx="300.94" cy="789.5200000000001" r="9.5" fill="#D9AE4F"/><circle cx="300.94" cy="789.5200000000001" r="4.5" fill="#1C2124"/>
+<circle cx="499.06" cy="789.5200000000001" r="9.5" fill="#D9AE4F"/><circle cx="499.06" cy="789.5200000000001" r="4.5" fill="#1C2124"/>
+<circle cx="300.94" cy="822.5400000000001" r="9.5" fill="#D9AE4F"/><circle cx="300.94" cy="822.5400000000001" r="4.5" fill="#1C2124"/>
+<circle cx="499.06" cy="822.5400000000001" r="9.5" fill="#D9AE4F"/><circle cx="499.06" cy="822.5400000000001" r="4.5" fill="#1C2124"/>
+<circle cx="300.94" cy="855.5600000000001" r="9.5" fill="#D9AE4F"/><circle cx="300.94" cy="855.5600000000001" r="4.5" fill="#1C2124"/>
+<circle cx="499.06" cy="855.5600000000001" r="9.5" fill="#D9AE4F"/><circle cx="499.06" cy="855.5600000000001" r="4.5" fill="#1C2124"/>
+<text x="313.94" y="660.94" class="silks" text-anchor="start">5V</text>
+<text x="486.06" y="660.94" class="silks" text-anchor="end">D0</text>
+<text x="313.94" y="693.96" class="silks" text-anchor="start">GND</text>
+<text x="486.06" y="693.96" class="silks" text-anchor="end">D1</text>
+<text x="313.94" y="726.98" class="silks" text-anchor="start">3V3</text>
+<text x="486.06" y="726.98" class="silks" text-anchor="end">D2</text>
+<text x="313.94" y="760.0" class="silks" text-anchor="start">D10</text>
+<text x="486.06" y="760.0" class="silks" text-anchor="end">D3</text>
+<text x="313.94" y="793.0200000000001" class="silks" text-anchor="start">D9</text>
+<text x="486.06" y="793.0200000000001" class="silks" text-anchor="end">D4</text>
+<text x="313.94" y="826.0400000000001" class="silks" text-anchor="start">D8</text>
+<text x="486.06" y="826.0400000000001" class="silks" text-anchor="end">D5</text>
+<text x="313.94" y="859.0600000000001" class="silks" text-anchor="start">D7</text>
+<text x="486.06" y="859.0600000000001" class="silks" text-anchor="end">D6</text>
+<path d="M383.1 643.4L255.0 641.44L241.0 641.44" stroke="#566770" fill="none"/>
+<rect x="167.0" y="629.44" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="204" y="645.94" class="chip" text-anchor="middle" fill="#FFFFFF">MTDO</text>
+<rect x="81.0" y="629.44" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="120" y="645.94" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO40</text>
+<path d="M416.9 643.4L545.0 641.44L559.0 641.44" stroke="#566770" fill="none"/>
+<rect x="559.0" y="629.44" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="596" y="645.94" class="chip" text-anchor="middle" fill="#FFFFFF">MTDI</text>
+<rect x="641.0" y="629.44" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="680" y="645.94" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO41</text>
+<circle cx="383.1" cy="643.4" r="7" fill="#D9AE4F"/>
+<circle cx="416.9" cy="643.4" r="7" fill="#D9AE4F"/>
+<path d="M383.1 675.9L255.0 674.46L241.0 674.46" stroke="#566770" fill="none"/>
+<rect x="167.0" y="662.46" width="74" height="24" rx="4" fill="#0E1214"/>
+<text x="204" y="678.96" class="chip" text-anchor="middle" fill="#FFFFFF">GND</text>
+<path d="M416.9 675.9L545.0 674.46L559.0 674.46" stroke="#566770" fill="none"/>
+<rect x="559.0" y="662.46" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="596" y="678.96" class="chip" text-anchor="middle" fill="#FFFFFF">EN</text>
+<rect x="641.0" y="662.46" width="78" height="24" rx="4" fill="#6B808C"/>
+<text x="680" y="678.96" class="chip" text-anchor="middle" fill="#FFFFFF">CHIP_PU</text>
+<circle cx="383.1" cy="675.9" r="7" fill="#D9AE4F"/>
+<circle cx="416.9" cy="675.9" r="7" fill="#D9AE4F"/>
+<path d="M383.1 711.0L255.0 707.48L241.0 707.48" stroke="#566770" fill="none"/>
+<rect x="167.0" y="695.48" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="204" y="711.98" class="chip" text-anchor="middle" fill="#FFFFFF">MTCK</text>
+<rect x="81.0" y="695.48" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="120" y="711.98" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO39</text>
+<path d="M416.9 711.0L545.0 707.48L559.0 707.48" stroke="#566770" fill="none"/>
+<rect x="559.0" y="695.48" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="596" y="711.98" class="chip" text-anchor="middle" fill="#FFFFFF">MTMS</text>
+<rect x="641.0" y="695.48" width="78" height="24" rx="4" fill="#24343D"/>
+<text x="680" y="711.98" class="chip" text-anchor="middle" fill="#FFFFFF">GPIO42</text>
+<circle cx="383.1" cy="711.0" r="7" fill="#D9AE4F"/>
+<circle cx="416.9" cy="711.0" r="7" fill="#D9AE4F"/>
+<path d="M383.1 744.8L255.0 740.5L241.0 740.5" stroke="#566770" fill="none"/>
+<rect x="167.0" y="728.5" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="204" y="745.0" class="chip" text-anchor="middle" fill="#FFFFFF">USB D+</text>
+<path d="M416.9 744.8L545.0 740.5L559.0 740.5" stroke="#566770" fill="none"/>
+<rect x="559.0" y="728.5" width="74" height="24" rx="4" fill="#6B808C"/>
+<text x="596" y="745.0" class="chip" text-anchor="middle" fill="#FFFFFF">USB D-</text>
+<circle cx="383.1" cy="744.8" r="7" fill="#D9AE4F"/>
+<circle cx="416.9" cy="744.8" r="7" fill="#D9AE4F"/>
+<path d="M466.9 729.2L545.0 773.5200000000001L559.0 773.5200000000001" stroke="#566770" fill="none"/>
+<rect x="444.9" y="723.2" width="22" height="12" rx="2" fill="#D9AE4F"/>
+<rect x="559.0" y="761.5200000000001" width="74" height="24" rx="4" fill="#0E1214"/>
+<text x="596" y="778.0200000000001" class="chip" text-anchor="middle" fill="#FFFFFF">BAT-</text>
+<path d="M466.9 756.5L545.0 806.5400000000001L559.0 806.5400000000001" stroke="#566770" fill="none"/>
+<rect x="444.9" y="750.5" width="22" height="12" rx="2" fill="#D9AE4F"/>
+<rect x="559.0" y="794.5400000000001" width="74" height="24" rx="4" fill="#C5362F"/>
+<text x="596" y="811.0400000000001" class="chip" text-anchor="middle" fill="#FFFFFF">BAT+</text>
+<text x="40" y="929" class="sub" text-anchor="start">MTDO, MTDI, MTCK, MTMS ใช้เป็น JTAG หรือ GPIO ได้</text>
+<text x="780" y="560" class="h2" text-anchor="start">ข้อควรรู้</text>
+<text x="780" y="590" class="noteb" text-anchor="start">ไฟเลี้ยง</text>
+<text x="780" y="610" class="note" text-anchor="start">5V ต่อกับ VBUS ของ USB ถ้าจ่ายเข้าขานี้ต้องมีไดโอดกันย้อน</text>
+<text x="780" y="629" class="note" text-anchor="start">3V3 จ่ายออกได้สูงสุด 700 mA · BAT รับแบตเตอรี่ 3.7 V</text>
+<text x="780" y="657" class="noteb" text-anchor="start">Strapping</text>
+<text x="780" y="677" class="note" text-anchor="start">GPIO0 เลือกโหมดบูต · GPIO3 เลือกแหล่งสัญญาณ JTAG</text>
+<text x="780" y="696" class="note" text-anchor="start">GPIO45 และ GPIO46 ไม่ได้ออกมาที่ pad</text>
+<text x="780" y="724" class="noteb" text-anchor="start">ADC</text>
+<text x="780" y="744" class="note" text-anchor="start">D6 และ D7 ไม่มี ADC ขา A0-A5, A8-A10 อยู่บน ADC1</text>
+<text x="780" y="772" class="noteb" text-anchor="start">PWM และ peripheral</text>
+<text x="780" y="792" class="note" text-anchor="start">ทุก GPIO สั่ง PWM ได้</text>
+<text x="780" y="811" class="note" text-anchor="start">I2C, SPI, UART ในรูปเป็นขาที่ Seeed กำหนดไว้</text>
+<text x="780" y="839" class="noteb" text-anchor="start">รุ่น Sense</text>
+<text x="780" y="859" class="note" text-anchor="start">D0-D10 เหมือนกัน แต่ SD ใช้ GPIO7-9 และ GPIO21</text>
+<text x="780" y="878" class="note" text-anchor="start">กล้องใช้ GPIO39-40</text>
+<path d="M40 952H1160" stroke="#C9D2D2"/>
+<text x="40" y="972" class="src" text-anchor="start">ที่มา: wiki.seeedstudio.com/xiao_esp32s3_getting_started · XIAO_ESP32-S3_front/back_pinout.png · schematic XIAO ESP32S3 v1.4 (260226)</text>
+<text x="40" y="990" class="src" text-anchor="start">วาดใหม่จากเอกสารของ Seeed Studio เมื่อ 2026-11-03 ไม่ใช่เอกสารทางการ</text>
+</svg>
